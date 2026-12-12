@@ -1,0 +1,33 @@
+================ MINH CHỨNG ================
+338057626643	arn:aws:sts::338057626643:assumed-role/voclabs/<email-da-che>
+Region: us-east-1
+Giờ:    12/12/2026 04:11:24 (giờ VN)
+============================================
+== Máy EC2 của đồ án
+---------------------------------------------------------------------------------------
+|                                  DescribeInstances                                  |
++----------------------+-----------------------+---------------+-----------+----------+
+|  i-09df15ab3ff8ee2fa |  cspm-prowler-runner  |  CSPM-Prowler |  24110181 |  running |
+|  i-03b741f2b286539ef |  cspm-target          |  CSPM-Prowler |  24110181 |  running |
++----------------------+-----------------------+---------------+-----------+----------+
+== Mọi tài nguyên có tag Project=CSPM-Prowler
+--------------------------------------------------------------------------------------------------------------------------
+|                                                      GetResources                                                      |
++------------------------------------------------------------------------------------------------------------+-----------+
+|  arn:aws:ec2:us-east-1:338057626643:volume/vol-01b8eedc9f006d868                                           |  24110181 |
+|  arn:aws:s3:::cspm-archive-338057626643                                                                    |  24110181 |
+|  arn:aws:cloudwatch:us-east-1:338057626643:alarm:cspm-high-findings                                        |  24110181 |
+|  arn:aws:cloudwatch::338057626643:dashboard/CSPM-Prowler                                                   |  24110181 |
+|  arn:aws:ec2:us-east-1:338057626643:volume/vol-01b20d02e958f22e2                                           |  24110181 |
+|  arn:aws:ec2:us-east-1:338057626643:security-group/sg-0172c8c2faeea3f31                                    |  24110181 |
+|  arn:aws:cloudformation:us-east-1:338057626643:stack/cspm-foundation/69efcc40-f583-11f1-bebf-0e1069bbdfb7  |  24110181 |
+|  arn:aws:ec2:us-east-1:338057626643:instance/i-03b741f2b286539ef                                           |  24110181 |
+|  arn:aws:ec2:us-east-1:338057626643:security-group/sg-08c71bf6a99f28e28                                    |  24110181 |
+|  arn:aws:ec2:us-east-1:338057626643:instance/i-09df15ab3ff8ee2fa                                           |  24110181 |
+|  arn:aws:s3:::cspm-test-338057626643                                                                       |  24110181 |
+|  arn:aws:ec2:us-east-1:338057626643:volume/vol-015187eeb77526882                                           |  24110181 |
+|  arn:aws:sns:us-east-1:338057626643:cspm-alerts                                                            |  24110181 |
+|  arn:aws:events:us-east-1:338057626643:rule/cspm-high-findings                                             |  24110181 |
+|  arn:aws:s3:::prowler-reports-338057626643                                                                 |  24110181 |
++------------------------------------------------------------------------------------------------------------+-----------+
+== Tài nguyên thiếu tag Owner (None ở cột cuối) cần gắn: aws ec2 create-tags --resources <id> --tags Key=Owner,Value=24110181

@@ -1,0 +1,29 @@
+================ MINH CHỨNG ================
+338057626643	arn:aws:sts::338057626643:assumed-role/voclabs/<email-da-che>
+Region: us-east-1
+Giờ:    12/12/2026 12:43:41 (giờ VN)
+============================================
+Prowler, file: /home/cloudshell-user/baseline/ec2/compliance/baseline-ec2_cis_5.0_aws.csv
+Prowler CIS 5.0: 39 yêu cầu: PASS 5, FAIL 32, MANUAL 2
+Yêu cầu FAIL: 1.7, 1.8, 1.16, 1.17, 1.20, 2.1.1, 2.1.2, 2.1.4, 3.1, 3.7, 3.8, 3.9, 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 4.7, 4.8, 4.9, 4.10, 4.11, 4.12, 4.13, 4.14, 4.15, 5.1.1, 5.2, 5.3, 5.4, 5.7
+
+== Security Hub CSPM, chuẩn CIS 5.0.0: control đang FAILED
+Số finding FAILED: 19; số control khác nhau: 17
+      3 S3.20	LOW
+      1 S3.23	MEDIUM
+      1 S3.22	MEDIUM
+      1 S3.1	MEDIUM
+      1 IAM.9	CRITICAL
+      1 IAM.6	CRITICAL
+      1 IAM.28	HIGH
+      1 IAM.18	LOW
+      1 IAM.16	LOW
+      1 IAM.15	MEDIUM
+      1 EC2.8	HIGH
+      1 EC2.7	MEDIUM
+      1 EC2.6	MEDIUM
+      1 EC2.53	HIGH
+      1 Config.1	CRITICAL
+      1 CloudTrail.1	HIGH
+      1 Account.1	MEDIUM
+Chụp thêm trên console: Security Hub CSPM > Security standards > CIS 5.0.0 (điểm %).
