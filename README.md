@@ -6,7 +6,7 @@
 | Họ tên | MSSV | Vai trò |
 | --- | --- | --- |
 | Lê Quang Duy | 24110181 | Trưởng nhóm, tài khoản Learner Lab chính |
-| Bùi Sĩ Khang | 24110238 | Tài khoản Learner Lab phụ (kiểm thử độc lập) |
+| Bùi Sĩ Khang ([TieuKhang06](https://github.com/TieuKhang06)) | 24110238 | Tài khoản Learner Lab phụ (kiểm thử độc lập) |
 
 Môi trường: AWS Academy Learner Lab, region `us-east-1`, chỉ dùng quyền phiên lab và `LabRole`/`LabInstanceProfile` (không tạo IAM user/role). Công cụ: Prowler CLI 5.54.0 (CloudShell), AWS Security Hub CSPM, AWS Config, CloudFormation, EventBridge, SNS, CloudWatch.
 
