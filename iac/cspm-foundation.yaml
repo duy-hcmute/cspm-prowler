@@ -1,0 +1,141 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: >
+  CSPM-Prowler (Phase 1): bucket luu tru bao cao dung chuan bao mat, SNS + EventBridge
+  canh bao finding HIGH/CRITICAL cua Security Hub CSPM, CloudWatch alarm va dashboard.
+  Khong tao IAM user/role (dung duoc trong AWS Academy Learner Lab).
+
+Parameters:
+  Owner:
+    Type: String
+    Default: "24110181"
+    Description: MSSV nguoi so huu tai nguyen
+  AlertEmail:
+    Type: String
+    Description: Email nhan canh bao (phai bam Confirm trong email AWS gui)
+
+Resources:
+  ArchiveBucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      BucketName: !Sub cspm-archive-${AWS::AccountId}
+      PublicAccessBlockConfiguration:          # s3_bucket_level_public_access_block
+        BlockPublicAcls: true
+        IgnorePublicAcls: true
+        BlockPublicPolicy: true
+        RestrictPublicBuckets: true
+      VersioningConfiguration:                 # s3_bucket_object_versioning
+        Status: Enabled
+      BucketEncryption:                        # s3_bucket_default_encryption
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault:
+              SSEAlgorithm: AES256
+      LifecycleConfiguration:                  # tiet kiem chi phi: xoa version cu sau 30 ngay
+        Rules:
+          - Id: expire-old-versions
+            Status: Enabled
+            NoncurrentVersionExpiration:
+              NoncurrentDays: 30
+      Tags:
+        - { Key: Project, Value: CSPM-Prowler }
+        - { Key: Owner, Value: !Ref Owner }
+
+  ArchiveBucketPolicy:                         # s3_bucket_secure_transport_policy
+    Type: AWS::S3::BucketPolicy
+    Properties:
+      Bucket: !Ref ArchiveBucket
+      PolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Sid: DenyInsecureTransport
+            Effect: Deny
+            Principal: "*"
+            Action: "s3:*"
+            Resource:
+              - !GetAtt ArchiveBucket.Arn
+              - !Sub "${ArchiveBucket.Arn}/*"
+            Condition:
+              Bool:
+                aws:SecureTransport: "false"
+
+  AlertsTopic:
+    Type: AWS::SNS::Topic
+    Properties:
+      TopicName: cspm-alerts
+      Subscription:
+        - Protocol: email
+          Endpoint: !Ref AlertEmail
+      Tags:
+        - { Key: Project, Value: CSPM-Prowler }
+        - { Key: Owner, Value: !Ref Owner }
+
+  AlertsTopicPolicy:                           # cho phep EventBridge gui vao topic
+    Type: AWS::SNS::TopicPolicy
+    Properties:
+      Topics: [!Ref AlertsTopic]
+      PolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Sid: AllowEventBridge
+            Effect: Allow
+            Principal: { Service: events.amazonaws.com }
+            Action: sns:Publish
+            Resource: !Ref AlertsTopic
+
+  HighFindingRule:
+    Type: AWS::Events::Rule
+    Properties:
+      Name: cspm-high-findings
+      Description: Finding moi muc HIGH/CRITICAL, trang thai FAILED tu Security Hub CSPM
+      EventPattern:
+        source: [aws.securityhub]
+        detail-type: [Security Hub Findings - Imported]
+        detail:
+          findings:
+            Severity:
+              Label: [HIGH, CRITICAL]
+            Compliance:
+              Status: [FAILED]
+            Workflow:
+              Status: [NEW]
+            RecordState: [ACTIVE]
+      State: ENABLED
+      Targets:
+        - Id: sns
+          Arn: !Ref AlertsTopic
+
+  HighFindingAlarm:                           # canh bao khi rule bat duoc >= 1 su kien trong 5 phut
+    Type: AWS::CloudWatch::Alarm
+    Properties:
+      AlarmName: cspm-high-findings
+      Namespace: AWS/Events
+      MetricName: MatchedEvents
+      Dimensions:
+        - Name: RuleName
+          Value: !Ref HighFindingRule
+      Statistic: Sum
+      Period: 300
+      EvaluationPeriods: 1
+      Threshold: 1
+      ComparisonOperator: GreaterThanOrEqualToThreshold
+      TreatMissingData: notBreaching
+      AlarmActions: [!Ref AlertsTopic]
+
+  TrendDashboard:
+    Type: AWS::CloudWatch::Dashboard
+    Properties:
+      DashboardName: CSPM-Prowler
+      DashboardBody: !Sub |
+        {"widgets":[{"type":"metric","x":0,"y":0,"width":12,"height":6,
+          "properties":{"title":"So FAIL cua Prowler theo muc do","region":"${AWS::Region}","stat":"Maximum","period":86400,
+          "metrics":[["CSPM/Prowler","FailedFindings","Severity","critical"],["...","high"],["...","medium"],["...","low"]]}},
+         {"type":"metric","x":12,"y":0,"width":12,"height":6,
+          "properties":{"title":"Su kien HIGH/CRITICAL khop rule","region":"${AWS::Region}","stat":"Sum","period":300,
+          "metrics":[["AWS/Events","MatchedEvents","RuleName","cspm-high-findings"]]}},
+         {"type":"alarm","x":0,"y":6,"width":24,"height":3,
+          "properties":{"title":"Trang thai alarm","alarms":["arn:aws:cloudwatch:${AWS::Region}:${AWS::AccountId}:alarm:cspm-high-findings"]}}]}
+
+Outputs:
+  ArchiveBucketName:
+    Value: !Ref ArchiveBucket
+  AlertsTopicArn:
+    Value: !Ref AlertsTopic
