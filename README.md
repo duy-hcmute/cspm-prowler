@@ -1,0 +1,83 @@
+# cspm-prowler: Cloud Security Posture Assessment với Prowler (AWS)
+
+Đồ án môn Điện toán đám mây (Cloud Computing), HK1 2026–2027, Khoa CNTT, Trường ĐH Công nghệ Kỹ thuật TP.HCM.
+Đề tài: **Cloud Security Posture Assessment with Prowler/ScoutSuite** (nhóm Security & Compliance). GVHD: thầy Huỳnh Xuân Phụng.
+
+| Họ tên | MSSV | Vai trò |
+| --- | --- | --- |
+| Lê Quang Duy | 24110181 | Trưởng nhóm, tài khoản Learner Lab chính |
+| Bùi Sĩ Khang | 24110238 | Tài khoản Learner Lab phụ (kiểm thử độc lập) |
+
+Môi trường: AWS Academy Learner Lab, region `us-east-1`, chỉ dùng quyền phiên lab và `LabRole`/`LabInstanceProfile` (không tạo IAM user/role). Công cụ: Prowler CLI 5.54.0 (CloudShell), AWS Security Hub CSPM, AWS Config, CloudFormation, EventBridge, SNS, CloudWatch.
+
+![Sơ đồ kiến trúc](docs/architecture/architecture.png)
+
+## Kết quả tuần 1 (04/12–11/12/2026)
+
+- Tài khoản chính: quét baseline toàn bộ `us-east-1` bằng Prowler 5.54.0 → **373 kết quả: 216 PASS, 127 FAIL, 30 MANUAL**. FAIL theo mức độ: Critical 2, High 32, Medium 59, Low 34. Dịch vụ nhiều FAIL nhất: S3 28, IAM 22, CloudWatch 21, EC2 21, Lambda 15. 81 check khác nhau bị FAIL.
+- Security Hub CSPM (tài khoản chính): điểm bảo mật **84%** (330 control Passed, 54 Failed).
+- Tài khoản phụ: smoke test S3 (22 check, 35 kết quả: 16 PASS, 19 FAIL, 0 AccessDenied), AWS Config ghi liên tục, stack CloudFormation `cspm-foundation` CREATE_COMPLETE.
+- Chi tiết: [evidence/week1/README.md](evidence/week1/README.md), nhật ký giờ làm: [docs/worklogs/week-01/worklog.md](docs/worklogs/week-01/worklog.md).
+
+## Cấu trúc thư mục
+
+```
+cspm-prowler/
+├── scripts/
+│   ├── common.sh                 # Biến dùng chung (region, tag, bucket), khối MINH CHỨNG
+│   ├── install-cloudshell.sh     # Cài Prowler 5.54.0 vào /tmp/prowler-venv
+│   ├── smoke-test.sh             # Quét thử riêng S3, gom AccessDenied
+│   ├── create-test-resources.sh  # Tạo tài nguyên lỗi có chủ đích
+│   ├── run-scan.sh               # Quét us-east-1, xuất CSV/HTML/OCSF, đẩy lên S3
+│   ├── summarize.py              # Thống kê FAIL theo mức độ/dịch vụ, ghi findings-classify.csv
+│   ├── fix-tags.sh               # Gắn lại tag bucket theo quy ước
+│   ├── week1-check.sh            # Ghi nhận VPC mặc định, LabRole, Config, Security Hub
+│   ├── securityhub-export.sh     # Xuất finding FAILED của Security Hub CSPM
+│   ├── compare.py                # Đối chiếu Prowler với Security Hub theo control FSBP
+│   ├── launch-runner.sh, ec2-userdata.sh  # EC2 chạy Prowler (tuần 2)
+│   ├── publish-metrics.sh        # Đẩy số FAIL lên CloudWatch (namespace CSPM/Prowler)
+│   ├── remediate.sh              # Sửa lỗi theo số, in trạng thái trước/sau (tuần 3)
+│   ├── tuan2.sh                  # Chạy các việc tuần 2 theo mạch
+│   └── cleanup.sh                # Dọn tài nguyên thử (tuần 4)
+├── iac/cspm-foundation.yaml      # CloudFormation: bucket lưu trữ, SNS, EventBridge, CloudWatch
+├── docs/
+│   ├── architecture/             # Sơ đồ kiến trúc (draw.io, PNG)
+│   ├── research.md               # Tìm hiểu Security Hub CSPM, Config, CloudWatch, EventBridge, SNS
+│   ├── guidelines/               # Quy ước đặt tên và gắn tag
+│   ├── plans/week-01, week-02/   # Kế hoạch và phân công từng tuần
+│   ├── worklogs/week-01/         # Nhật ký giờ làm tuần 1
+│   └── test-resources.md         # Danh sách tài nguyên lỗi có chủ đích
+├── evidence/week1/               # Ảnh minh chứng tuần 1 (Hình 2–37), tách theo tài khoản
+├── reports/week1/                # Bảng kết quả quét baseline
+└── AI-USAGE.md                   # Khai báo sử dụng AI
+```
+
+## Cách chạy (trong AWS CloudShell)
+
+```bash
+cd ~/cspm-prowler && export OWNER=<MSSV>
+bash scripts/install-cloudshell.sh          # cài Prowler 5.54.0 vào /tmp/prowler-venv (mỗi phiên lab)
+bash scripts/smoke-test.sh                  # quét thử riêng S3, gom AccessDenied
+bash scripts/create-test-resources.sh       # SG mở 22/3389, EC2 cho IMDSv1, EBS không mã hóa, S3 không versioning
+bash scripts/run-scan.sh baseline           # prowler aws -f us-east-1 -M csv html json-ocsf, đẩy lên S3
+python3 scripts/summarize.py /tmp/out-baseline-cloudshell/baseline-cloudshell.csv
+# tuần 3–4: remediate.sh <số lỗi> → run-scan.sh after-fix → compare.py → cleanup.sh
+```
+
+Triển khai hạ tầng cảnh báo:
+
+```bash
+aws cloudformation deploy --stack-name cspm-foundation --template-file iac/cspm-foundation.yaml \
+  --parameter-overrides Owner=<MSSV> AlertEmail=<email> --region us-east-1 --tags Project=CSPM-Prowler Owner=<MSSV>
+```
+
+## Tiến độ
+
+| Tuần | Thời gian | Nội dung |
+| --- | --- | --- |
+| 1 | 04/12–11/12 | Kiến trúc, bucket báo cáo, cài Prowler, bật Security Hub CSPM và Config, quét baseline |
+| 2 | 11/12–18/12 | EC2 runner, phân loại ≥ 20 lỗi, đối chiếu Prowler với Security Hub (CIS 5.0.0) |
+| 3 | 18/12–25/12 | Sửa ≥ 10 lỗi, đưa findings vào Security Hub, giám sát |
+| 4 | 25/12–01/01 | Quét lại, so sánh trước/sau, chi phí, dọn dẹp, báo cáo cuối |
+
+Khai báo dùng AI: [AI-USAGE.md](AI-USAGE.md).

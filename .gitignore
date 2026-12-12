@@ -1,0 +1,7 @@
+test-resources.env
+*.log
+/out-*/
+.venv/
+*.png.raw
+__pycache__/
+*.docx
