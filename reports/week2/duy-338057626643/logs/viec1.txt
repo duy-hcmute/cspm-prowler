@@ -1,0 +1,116 @@
+================ MINH CHỨNG ================
+338057626643	arn:aws:sts::338057626643:assumed-role/voclabs/<email-da-che>
+Region: us-east-1
+Giờ:    12/12/2026 04:04:15 (giờ VN)
+============================================
+File đã tải:
+~/baseline/cloudshell/baseline-cloudshell.csv
+~/baseline/cloudshell/accessdenied.txt
+~/baseline/cloudshell/compliance/baseline-cloudshell_iso27001_2013_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_dora_2022_2554.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_nist_800_53_revision_4_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_cis_6.0_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_aws_account_security_onboarding_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_cisa_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_prowler_threatscore_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_cmmc_2.0.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_ffiec_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_cis_1.4_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_hipaa_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_cis_1.5_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_pci_3.2.1_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_nis2_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_nist_800_171_revision_2_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_mitre_attack_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_ens_rd2022_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_secnumcloud_3.2_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_rbi_cyber_security_framework_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_kisa_isms_p_2023_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_soc2_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_aws_well_architected_framework_reliability_pillar_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_aws_foundational_technical_review_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_cis_3.0_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_fedramp_20x_ksi_2026.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_aws_audit_manager_control_tower_guardrails_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_aws_foundational_security_best_practices_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_gdpr_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_cis_4.0_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_pci_4.0_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_nist_csf_1.1_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_cis_7.0_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_aws_well_architected_framework_security_pillar_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_gxp_eu_annex_11_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_fedramp_20x_frr_class_c_2026.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_nist_csf_2.0_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_fedramp_low_revision_4_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_fedramp_moderate_revision_4_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_cis_5.0_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_asd_essential_eight_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_kisa_isms_p_2023_korean_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_cis_2.0_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_aws_ai_security_framework_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_c5_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_cis_controls_8.1.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_csa_ccm_4.0.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_gxp_21_cfr_part_11_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_iso27001_2022_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_ccc_aws.csv
+~/baseline/cloudshell/compliance/baseline-cloudshell_nist_800_53_revision_5_aws.csv
+~/baseline/ec2/baseline-ec2.csv
+~/baseline/ec2/compliance/baseline-ec2_cis_4.0_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_c5_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_cis_7.0_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_kisa_isms_p_2023_korean_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_nist_csf_1.1_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_aws_well_architected_framework_security_pillar_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_csa_ccm_4.0.csv
+~/baseline/ec2/compliance/baseline-ec2_kisa_isms_p_2023_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_fedramp_low_revision_4_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_iso27001_2013_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_cis_1.5_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_aws_foundational_security_best_practices_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_iso27001_2022_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_fedramp_20x_frr_class_c_2026.csv
+~/baseline/ec2/compliance/baseline-ec2_mitre_attack_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_hipaa_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_aws_foundational_technical_review_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_asd_essential_eight_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_ens_rd2022_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_nis2_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_nist_800_53_revision_4_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_nist_800_171_revision_2_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_cis_3.0_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_gdpr_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_cis_6.0_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_cis_5.0_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_gxp_21_cfr_part_11_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_secnumcloud_3.2_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_rbi_cyber_security_framework_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_cmmc_2.0.csv
+~/baseline/ec2/compliance/baseline-ec2_cisa_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_aws_well_architected_framework_reliability_pillar_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_aws_audit_manager_control_tower_guardrails_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_nist_800_53_revision_5_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_pci_4.0_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_cis_1.4_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_ccc_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_nist_csf_2.0_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_aws_account_security_onboarding_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_cis_2.0_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_prowler_threatscore_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_soc2_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_aws_ai_security_framework_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_pci_3.2.1_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_ffiec_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_fedramp_20x_ksi_2026.csv
+~/baseline/ec2/compliance/baseline-ec2_fedramp_moderate_revision_4_aws.csv
+~/baseline/ec2/compliance/baseline-ec2_dora_2022_2554.csv
+~/baseline/ec2/compliance/baseline-ec2_cis_controls_8.1.csv
+~/baseline/ec2/compliance/baseline-ec2_gxp_eu_annex_11_aws.csv
+
+== /home/cloudshell-user/baseline/ec2/baseline-ec2.csv: 451 kết quả
+Trạng thái: {'MANUAL': 30, 'PASS': 281, 'FAIL': 140}
+FAIL theo mức độ: {'critical': 2, 'high': 35, 'medium': 65, 'low': 38, 'informational': 0}
+FAIL theo dịch vụ (top 10): [('s3', 34), ('ec2', 26), ('iam', 22), ('cloudwatch', 21), ('awslambda', 15), ('cloudtrail', 5), ('vpc', 5), ('sagemaker', 3), ('cloudformation', 2), ('guardduty', 2)]
+Có 82 check khác nhau bị FAIL. Đã ghi findings-classify.csv.
+Đã lưu reports/tuan2/findings-classify.csv (gốc phân loại là lần quét EC2).

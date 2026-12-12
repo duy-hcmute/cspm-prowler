@@ -1,0 +1,10 @@
+================ MINH CHỨNG ================
+338057626643	arn:aws:sts::338057626643:assumed-role/voclabs/<email-da-che>
+Region: us-east-1
+Giờ:    12/12/2026 03:44:31 (giờ VN)
+============================================
+Dùng reports/sh-findings.json có sẵn (xuất ngày 11/12 16:57).
+Control FSBP cả hai cùng FAIL: 14
+Chỉ Prowler FAIL: 12   Chỉ Security Hub FAIL: 44
+Check Prowler FAIL không thuộc FSBP (Prowler phủ thêm): 50
+Đã ghi reports/compare.csv
