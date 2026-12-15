@@ -1,13 +1,31 @@
 # Worklog tuần 2 (11/12 đến 18/12/2026)
 
-Mỗi người ≥ 8 giờ/tuần. Bảng dưới là phần của Lê Quang Duy chạy trên tài khoản chính; phần của Bùi Sĩ Khang bổ sung khi Khang nộp kết quả.
+Mỗi người ≥ 8 giờ/tuần. Số Hình là số trong báo cáo tuần 2. Phần Bùi Sĩ Khang do Khang tự ghi bằng tài khoản của mình.
 
 ## Lê Quang Duy (24110181)
 
-| Thời điểm | Việc | Giờ | Minh chứng |
+| Ngày | Việc | Giờ | Minh chứng |
 | --- | --- | --- | --- |
-| 12/12/2026 04:05 | Việc 5: Bật CIS AWS Foundations Benchmark 5.0.0 trên Security Hub CSPM | 1 | d24_bat_cis_5.0.0.png |
-| 12/12/2026 03:44 | Việc 3: Đối chiếu Prowler với Security Hub CSPM theo control FSBP | 1 | d28_doi_chieu_prowler_securityhub.png |
-| 12/12/2026 12:43 | Việc 6: Đối chiếu Prowler và Security Hub theo CIS 5.0 | 1 | d29_cis_5.0_prowler_va_securityhub.png (+ d30_securityhub_cis_5.0.0_diem.png chụp trên console) |
+| 11/12–12/12 | Tìm hiểu đề bài, hướng dẫn lab và tài liệu (CIS 5.0.0, FSBP, Prowler, Security Hub CSPM) | 3 | Ghi chú tìm hiểu |
+| 11/12 | Tạo máy runner EC2, cài Prowler 5.55.0 | 0,25 | Hình 40 |
+| 12/12 | Quét baseline trên runner, đưa báo cáo lên S3, dừng máy | 0,25 | Hình 41, 42 |
+| 11/12 | Triển khai stack cspm-foundation, xác nhận SNS, đẩy metrics CloudWatch | 0,25 | Hình 44, 45 |
+| 11/12 | Xuất finding Security Hub CSPM (securityhub-export.sh) | 0,25 | Hình 56 |
+| 12/12 | Viết script tuan2.sh, kiểm tra tiền điều kiện | 0,25 | Hình 38 |
+| 12/12 | Việc 5: bật CIS 5.0.0 trên Security Hub CSPM | 0,25 | Hình 39 |
+| 12/12 | Việc 1: tải baseline từ S3, tạo danh sách phân loại | 0,25 | Hình 43 |
+| 12/12 | Việc 2: so sánh lần quét CloudShell và EC2 | 0,25 | Hình 54, 55 |
+| 12/12 | Việc 3: đối chiếu Prowler với Security Hub theo FSBP | 0,25 | Hình 56 |
+| 12/12 | Kiểm tra tag tài nguyên tài khoản chính | 0,25 | Hình 48 |
+| 12/12 | Việc 6: đối chiếu CIS 5.0 (Prowler và Security Hub) | 0,25 | Hình 57, 58 |
+| 12/12 | Việc 7: kiểm chứng luồng cảnh báo EventBridge, SNS, alarm | 0,25 | Hình 46, 47 |
+| 12/12 | Phân loại 12 lỗi, duyệt báo cáo | 0,5 | reports/week2/duy-338057626643/findings-duy.xlsx |
+| 12/12 | Đưa kết quả tuần 2 lên GitHub bằng tài khoản duy-hcmute | 0,75 | Lịch sử commit |
+| 13/12 | (Dự kiến) Rà sâu 12 lỗi của mình: mở tài nguyên trên console, xác nhận lỗi, ghi cách sửa cho tuần 3 | 1,5 | findings-duy.xlsx |
+| 14/12 | (Dự kiến) Chuẩn bị tuần 3: đọc các mục 1, 2, 3, 4, 5, 13, 15 của remediate.sh, ghi lệnh sửa và cách kiểm tra lại | 1 | docs/tuan3-chuan-bi-duy.md |
+| 15/12 | (Dự kiến) Viết phần của mình trong báo cáo, rà phần của Khang | 1,25 | Báo cáo tuần 2 |
+| 16/12 | (Dự kiến) Kiểm tra link, ảnh, nộp lên website | 0,5 | Trang nộp bài |
 
-Tổng giờ ghi tự động từ script: 3.00 (chưa gồm giờ đọc kết quả, phân loại và viết báo cáo; phần này Duy bổ sung trong báo cáo)
+Tổng giờ Lê Quang Duy: 7,25 giờ đã làm và 4,25 giờ dự kiến (13 đến 16/12), tổng 11,5 giờ (yêu cầu ≥ 8 giờ).
+
+Ghi chú: thời gian chạy lệnh do tuan2.sh tự ghi nằm ở reports/week2/duy-338057626643/logs/.
