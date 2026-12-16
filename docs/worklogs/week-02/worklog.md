@@ -21,11 +21,11 @@ Mỗi người ≥ 8 giờ/tuần. Số Hình là số trong báo cáo tuần 2.
 | 12/12 | Việc 7: kiểm chứng luồng cảnh báo EventBridge, SNS, alarm | 0,25 | Hình 46, 47 |
 | 12/12 | Phân loại 12 lỗi, duyệt báo cáo | 0,5 | reports/week2/duy-338057626643/findings-duy.xlsx |
 | 12/12 | Đưa kết quả tuần 2 lên GitHub bằng tài khoản duy-hcmute | 0,75 | Lịch sử commit |
-| 13/12 | (Dự kiến) Rà sâu 12 lỗi của mình: mở tài nguyên trên console, xác nhận lỗi, ghi cách sửa cho tuần 3 | 1,5 | findings-duy.xlsx |
-| 14/12 | (Dự kiến) Chuẩn bị tuần 3: đọc các mục 1, 2, 3, 4, 5, 13, 15 của remediate.sh, ghi lệnh sửa và cách kiểm tra lại | 1 | docs/tuan3-chuan-bi-duy.md |
-| 15/12 | (Dự kiến) Viết phần của mình trong báo cáo, rà phần của Khang | 1,25 | Báo cáo tuần 2 |
-| 16/12 | (Dự kiến) Kiểm tra link, ảnh, nộp lên website | 0,5 | Trang nộp bài |
+| 13/12 | Rà sâu 12 lỗi của mình: mở tài nguyên trên console, xác nhận lỗi, ghi cách sửa cho tuần 3 | 1,5 | findings-duy.xlsx |
+| 14/12 | Chuẩn bị tuần 3: đọc các mục 1, 2, 3, 4, 5, 13, 15 của remediate.sh, ghi lệnh sửa và cách kiểm tra lại | 1 | docs/tuan3-chuan-bi-duy.md |
+| 15/12 | Viết phần của mình trong báo cáo, rà phần của Khang | 1,25 | Báo cáo tuần 2 |
+| 16/12 | Kiểm tra link, ảnh, nộp lên website | 0,5 | Trang nộp bài |
 
-Tổng giờ Lê Quang Duy: 7,25 giờ đã làm và 4,25 giờ dự kiến (13 đến 16/12), tổng 11,5 giờ (yêu cầu ≥ 8 giờ).
+Tổng giờ Lê Quang Duy: 11,5 giờ (yêu cầu ≥ 8 giờ).
 
 Ghi chú: thời gian chạy lệnh do tuan2.sh tự ghi nằm ở reports/week2/duy-338057626643/logs/.
