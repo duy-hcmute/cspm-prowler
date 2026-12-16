@@ -19,6 +19,15 @@ Môi trường: AWS Academy Learner Lab, region `us-east-1`, chỉ dùng quyền
 - Tài khoản phụ: smoke test S3 (22 check, 35 kết quả: 16 PASS, 19 FAIL, 0 AccessDenied), AWS Config ghi liên tục, stack CloudFormation `cspm-foundation` CREATE_COMPLETE.
 - Chi tiết: [evidence/week1/README.md](evidence/week1/README.md), nhật ký giờ làm: [docs/worklogs/week-01/worklog.md](docs/worklogs/week-01/worklog.md).
 
+## Kết quả tuần 2 (11/12–18/12/2026)
+
+Mỗi thành viên tự commit bằng tài khoản của mình (Lê Quang Duy: duy-hcmute, Bùi Sĩ Khang: TieuKhang06).
+
+- Tài khoản chính (Duy): quét trên EC2 `cspm-prowler-runner` (Prowler 5.55.0, LabRole) → **451 kết quả, 140 FAIL**; 13 FAIL tăng so với CloudShell đều do tài nguyên mới. Bật CIS 5.0.0 trên Security Hub CSPM (**42%**) và Prowler `cis_5.0_aws` (32/39 yêu cầu FAIL). Đối chiếu FSBP: 14 control cả hai cùng FAIL. Luồng EventBridge → SNS → email đã kiểm chứng.
+- Tài khoản phụ (Khang): quét lại → **402 kết quả, 136 FAIL**, 0 AccessDenied; Security Hub CSPM **82%**.
+- Phân loại **24 lỗi** (mỗi người 12): 14 Sửa được, 4 Learner Lab chặn, 6 Chấp nhận rủi ro.
+- Chi tiết: [reports/week2/README.md](reports/week2/README.md), ảnh: [evidence/week2/README.md](evidence/week2/README.md), nhật ký giờ làm: [docs/worklogs/week-02/worklog.md](docs/worklogs/week-02/worklog.md).
+
 ## Cấu trúc thư mục
 
 ```
@@ -45,10 +54,10 @@ cspm-prowler/
 │   ├── research.md               # Tìm hiểu Security Hub CSPM, Config, CloudWatch, EventBridge, SNS
 │   ├── guidelines/               # Quy ước đặt tên và gắn tag
 │   ├── plans/week-01, week-02/   # Kế hoạch và phân công từng tuần
-│   ├── worklogs/week-01/         # Nhật ký giờ làm tuần 1
+│   ├── worklogs/week-01, week-02/ # Nhật ký giờ làm từng tuần
 │   └── test-resources.md         # Danh sách tài nguyên lỗi có chủ đích
-├── evidence/week1/               # Ảnh minh chứng tuần 1 (Hình 2–37), tách theo tài khoản
-├── reports/week1/                # Bảng kết quả quét baseline
+├── evidence/week1/, week2/       # Ảnh minh chứng từng tuần, tách theo tài khoản
+├── reports/week1/, week2/        # Kết quả quét, đối chiếu, bảng phân loại lỗi
 └── AI-USAGE.md                   # Khai báo sử dụng AI
 ```
 
