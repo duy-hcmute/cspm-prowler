@@ -4,6 +4,8 @@
 | --- | --- | --- | --- |
 | 1 | Claude (Anthropic), dùng bản chat miễn phí (Free) | Lập kế hoạch 4 tuần; gợi ý lệnh AWS CLI; viết bản đầu bộ script trong `scripts/` và template `iac/cspm-foundation.yaml`; vẽ bản đầu sơ đồ kiến trúc; tóm tắt tài liệu tìm hiểu; soạn bản nháp báo cáo và nội dung nộp trên website | Chạy mọi lệnh trên AWS Learner Lab thật; chụp ảnh minh chứng; đọc hiểu và sửa từng script trước khi chạy; đọc tài liệu gốc; họp nhóm; rà và chỉnh sửa sơ đồ, báo cáo |
 | 1 | ChatGPT (OpenAI), bản miễn phí | Hỗ trợ hỏi đáp, tra cứu và giải thích khái niệm chung trong quá trình tìm hiểu | Tự đối chiếu với tài liệu gốc của AWS và Prowler trước khi dùng |
+| 2 | Claude (Anthropic), bản chat miễn phí | Viết bản đầu script `tuan2.sh`; lập sơ đồ lộ trình tuần 2; gợi ý phân loại ban đầu cho danh sách lỗi; soạn khung báo cáo và README; ngày 12/12 Claude đẩy thử một số commit nháp (tác giả "Claude"), sau đó Duy xóa và tự đẩy lại bằng tài khoản của mình | Chạy mọi lệnh trên AWS Learner Lab thật trên tài khoản của mình; tự chụp ảnh; tự rà và quyết định từng dòng phân loại; tự commit bằng tài khoản riêng (duy-hcmute, TieuKhang06); kiểm tra số liệu và link |
+| 2 | ChatGPT (OpenAI), bản miễn phí | Hỏi đáp, giải thích khái niệm chung | Tự đối chiếu với tài liệu gốc của AWS và Prowler |
 
 
 Nhóm chỉ dùng hai công cụ AI dạng chat miễn phí là Claude và ChatGPT (không dùng gói trả phí, không dùng trợ lý tích hợp trong IDE). Các script và template do AI soạn bản đầu đều được nhóm chạy thử trên Learner Lab và sửa lại khi lỗi.
