@@ -1,6 +1,6 @@
 # Worklog tuần 2 (11/12 đến 18/12/2026)
 
-Mỗi người ≥ 8 giờ/tuần. Cột Minh chứng ghi tên ảnh trong evidence/week2/duy-338057626643/ (tên file giữ số cũ hinh-NN; số Hình trong báo cáo tuần 2 xem evidence/week2/README.md). Phần Bùi Sĩ Khang do Khang tự ghi bằng tài khoản của mình.
+Mỗi người ≥ 8 giờ/tuần. Cột Minh chứng ghi tên ảnh trong evidence/week2/duy-338057626643/ (tên file giữ số cũ hinh-NN; số Hình trong báo cáo tuần 2 xem evidence/week2/README.md). Phần Bùi Sĩ Khang do Khang cung cấp, Duy đẩy lên.
 
 ## Lê Quang Duy (24110181)
 
@@ -29,3 +29,16 @@ Mỗi người ≥ 8 giờ/tuần. Cột Minh chứng ghi tên ảnh trong evide
 Tổng giờ Lê Quang Duy: 11,5 giờ (yêu cầu ≥ 8 giờ).
 
 Ghi chú: thời gian chạy lệnh do tuan2.sh tự ghi nằm ở reports/week2/duy-338057626643/logs/.
+
+## Bùi Sĩ Khang (24110238)
+
+| Ngày | Việc | Giờ | Minh chứng |
+| --- | --- | --- | --- |
+| 15/12 | Đọc sơ đồ tuần 2, cài Prowler, kiểm tra tiền điều kiện (tuan2.sh check) | 0,5 | evidence/week2/khang-967702631932/k03_kiem_tra_tien_dieu_kien.png |
+| 12/12 | Kiểm tra tag tài nguyên tài khoản phụ (tuan2.sh K, việc 4) | 0,5 | evidence/week2/khang-967702631932/k04_kiem_tra_tag_tai_nguyen.png |
+| 15/12 | Quét lại baseline tài khoản phụ, đọc kết quả (việc 8) | 2 | k05, k06 |
+| 15/12 | Chụp và ghi nhận Security Hub CSPM có điểm | 0,5 | k07_securityhub_summary_co_diem.png |
+| 15/12 | Phân loại 12 lỗi | 2,5 | reports/week2/khang-967702631932/findings-classification-khang.csv |
+| 15/12 | Viết báo cáo tuần 2, chèn ảnh, worklog; đẩy ảnh và kết quả lên GitHub bằng tài khoản TieuKhang06 | 2,5 | Lịch sử commit TieuKhang06 |
+
+Tổng giờ Bùi Sĩ Khang: 8,5 giờ (yêu cầu ≥ 8 giờ).
