@@ -126,7 +126,7 @@ Resources:
       DashboardName: CSPM-Prowler
       DashboardBody: !Sub |
         {"widgets":[{"type":"metric","x":0,"y":0,"width":12,"height":6,
-          "properties":{"title":"So FAIL cua Prowler theo muc do","region":"${AWS::Region}","stat":"Maximum","period":86400,
+          "properties":{"title":"So FAIL cua Prowler theo muc do","region":"${AWS::Region}","stat":"Maximum","period":60,
           "metrics":[["CSPM/Prowler","FailedFindings","Severity","critical"],["...","high"],["...","medium"],["...","low"]]}},
          {"type":"metric","x":12,"y":0,"width":12,"height":6,
           "properties":{"title":"Su kien HIGH/CRITICAL khop rule","region":"${AWS::Region}","stat":"Sum","period":300,
