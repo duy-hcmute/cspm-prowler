@@ -155,7 +155,7 @@ lab(){ # thử thật 2 thao tác IAM bị nghi Learner Lab chặn, lưu log
   echo "== 2) Tạo role hỗ trợ (iam_support_role_created)"
   aws iam create-role --role-name cspm-support-role --assume-role-policy-document "{\"Version\":\"2012-10-17\",\"Statement\":[{\"Effect\":\"Allow\",\"Principal\":{\"AWS\":\"arn:aws:iam::$ACC:root\"},\"Action\":\"sts:AssumeRole\"}]}" \
     --tags Key=Project,Value=$PROJECT Key=Owner,Value=$OWNER --query Role.Arn --output text 2>&1 | tee $W/logs/lab-create-role.txt
-  grep -q arn:aws:iam $W/logs/lab-create-role.txt && { echo "Tạo được role (đề bài không cho tạo IAM role) -> xóa ngay."; aws iam delete-role --role-name cspm-support-role; }
+  grep -q '^arn:aws:iam::' $W/logs/lab-create-role.txt && { echo "Tạo được role (đề bài không cho tạo IAM role) -> xóa ngay."; aws iam delete-role --role-name cspm-support-role; }
   echo "Dòng AccessDenied ở trên là bằng chứng 'Learner Lab chặn' cho báo cáo."
 }
 
