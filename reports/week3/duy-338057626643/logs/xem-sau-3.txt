@@ -1,0 +1,9 @@
+================ MINH CHỨNG ================
+338057626643	arn:aws:sts::338057626643:assumed-role/voclabs/user5695668=24110181@student.hcmute.edu.vn
+Region: us-east-1
+Giờ:    17/12/2026 20:34:26 (giờ VN)
+============================================
+Lỗi số 3: Bắt buộc IMDSv2 trên EC2  (SAU khi sửa)
+  PASS  high     ec2_instance_imdsv2_enabled                                i-09df15ab3ff8ee2fa
+  PASS  high     ec2_instance_imdsv2_enabled                                i-03b741f2b286539ef
+=> Lỗi 3: 0 FAIL, 2 PASS

@@ -1,0 +1,8 @@
+================ MINH CHỨNG ================
+338057626643	arn:aws:sts::338057626643:assumed-role/voclabs/user5695668=24110181@student.hcmute.edu.vn
+Region: us-east-1
+Giờ:    17/12/2026 20:32:44 (giờ VN)
+============================================
+Lỗi số 4: Bật mã hóa EBS mặc định  (SAU khi sửa)
+  PASS  high     ec2_ebs_default_encryption                                 volume
+=> Lỗi 4: 0 FAIL, 1 PASS

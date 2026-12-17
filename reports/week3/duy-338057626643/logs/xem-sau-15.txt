@@ -1,0 +1,10 @@
+================ MINH CHỨNG ================
+338057626643	arn:aws:sts::338057626643:assumed-role/voclabs/user5695668=24110181@student.hcmute.edu.vn
+Region: us-east-1
+Giờ:    17/12/2026 20:34:45 (giờ VN)
+============================================
+Lỗi số 15: Mã hóa EBS volume  (SAU khi sửa)
+  PASS  high     ec2_ebs_volume_encryption                                  vol-01b20d02e958f22e2
+  PASS  high     ec2_ebs_volume_encryption                                  vol-00f6c98c5959efa48
+  PASS  high     ec2_ebs_volume_encryption                                  vol-027d248d101e3374a
+=> Lỗi 15: 0 FAIL, 3 PASS

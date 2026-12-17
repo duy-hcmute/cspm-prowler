@@ -1,0 +1,15 @@
+================ MINH CHỨNG ================
+338057626643	arn:aws:sts::338057626643:assumed-role/LabRole/i-09df15ab3ff8ee2fa
+Region: us-east-1
+Giờ:    17/12/2026 21:16:40 (giờ VN)
+============================================
+== 1) Đặt password policy (iam_password_policy_*)
+
+aws: [ERROR]: An error occurred (AccessDenied) when calling the UpdateAccountPasswordPolicy operation: User: arn:aws:sts::338057626643:assumed-role/LabRole/i-09df15ab3ff8ee2fa is not authorized to perform: iam:UpdateAccountPasswordPolicy on resource: * because no identity-based policy allows the iam:UpdateAccountPasswordPolicy action. Go to https://us-east-1.console.aws.amazon.com/iam/home?region=us-east-1#/authorization-details/7mhgn0lef4owyi69hvcz6a1s9 for complete details, or call the GetRequestAuthorizationDetails API with the following authorization id: 7mhgn0lef4owyi69hvcz6a1s9
+== 2) Tạo role hỗ trợ (iam_support_role_created)
+
+aws: [ERROR]: An error occurred (AccessDenied) when calling the CreateRole operation: User: arn:aws:sts::338057626643:assumed-role/LabRole/i-09df15ab3ff8ee2fa is not authorized to perform: iam:CreateRole on resource: arn:aws:iam::338057626643:role/cspm-support-role because no identity-based policy allows the iam:CreateRole action. Go to https://us-east-1.console.aws.amazon.com/iam/home?region=us-east-1#/authorization-details/bb7s1lqyh8x9vgrxbx8a39exr for complete details, or call the GetRequestAuthorizationDetails API with the following authorization id: bb7s1lqyh8x9vgrxbx8a39exr
+Tạo được role (đề bài không cho tạo IAM role) -> xóa ngay.
+
+aws: [ERROR]: An error occurred (NoSuchEntity) when calling the DeleteRole operation: The role with name cspm-support-role cannot be found.
+Dòng AccessDenied ở trên là bằng chứng 'Learner Lab chặn' cho báo cáo.

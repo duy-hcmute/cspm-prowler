@@ -1,0 +1,9 @@
+================ MINH CHỨNG ================
+338057626643	arn:aws:sts::338057626643:assumed-role/voclabs/user5695668=24110181@student.hcmute.edu.vn
+Region: us-east-1
+Giờ:    17/12/2026 20:35:43 (giờ VN)
+============================================
+Lỗi số 13: Tạo CloudTrail đa Region  (SAU khi sửa)
+  PASS  medium   cloudtrail_log_file_validation_enabled                     cspm-trail
+  PASS  high     cloudtrail_multi_region_enabled                            cspm-trail
+=> Lỗi 13: 0 FAIL, 2 PASS

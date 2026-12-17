@@ -1,0 +1,35 @@
+================ MINH CHỨNG ================
+338057626643	arn:aws:sts::338057626643:assumed-role/LabRole/i-09df15ab3ff8ee2fa
+Region: us-east-1
+Giờ:    17/12/2026 21:12:25 (giờ VN)
+============================================
+== Bật tích hợp Prowler trong Security Hub CSPM
+
+aws: [ERROR]: An error occurred (ResourceConflictException) when calling the EnableImportFindingsForProduct operation: arn:aws:securityhub:us-east-1:338057626643:product-subscription/prowler/prowler
+PRODUCTSUBSCRIPTIONS	arn:aws:securityhub:us-east-1:338057626643:product-subscription/prowler/prowler
+Tạm tắt rule cspm-high-findings để không nhận hàng chục email.
+== Quét và gửi finding FAIL lên Security Hub (Prowler tự lưu trữ finding cũ không còn lỗi) – 10-30 phút
+Sending findings to AWS Security Hub, please wait...
+129 findings sent to AWS Security Hub!
+Archiving previous findings in AWS Security Hub, please wait...
+20 findings archived in AWS Security Hub!
+Compliance Status of ASD_ESSENTIAL_EIGHT_AWS Framework:
+Đã bật lại rule cspm-high-findings.
+== Insight trên Security Hub: 'CSPM-Prowler: FAIL theo mức độ'
+------------------------------------
+|         GetInsightResults        |
++--------+-------------------------+
+|  Count |  GroupByAttributeValue  |
++--------+-------------------------+
+|  65    |  MEDIUM                 |
+|  38    |  LOW                    |
+|  35    |  HIGH                   |
+|  2     |  CRITICAL               |
++--------+-------------------------+
+Mở console: Security Hub CSPM > Insights > Custom insights > CSPM-Prowler: FAIL theo muc do (chụp ảnh).
+== Đẩy số FAIL theo mức độ lên CloudWatch (dashboard CSPM-Prowler)
+critical: 0
+high: 27
+medium: 64
+low: 38
+Xem: CloudWatch > Metrics > CSPM/Prowler

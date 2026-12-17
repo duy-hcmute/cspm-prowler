@@ -1,0 +1,7 @@
+================ MINH CHỨNG ================
+338057626643	arn:aws:sts::338057626643:assumed-role/voclabs/user5695668=24110181@student.hcmute.edu.vn
+Region: us-east-1
+Giờ:    17/12/2026 20:35:11 (giờ VN)
+============================================
+Lỗi số 13clear:   (SAU khi sửa)
+=> Lỗi 13clear: 0 FAIL, 0 PASS

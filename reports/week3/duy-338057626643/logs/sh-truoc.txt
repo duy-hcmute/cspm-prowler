@@ -1,0 +1,26 @@
+================ MINH CHỨNG ================
+338057626643	arn:aws:sts::338057626643:assumed-role/voclabs/user5695668=24110181@student.hcmute.edu.vn
+Region: us-east-1
+Giờ:    17/12/2026 20:12:14 (giờ VN)
+============================================
+== Bật tích hợp Prowler trong Security Hub CSPM
+{
+    "ProductSubscriptionArn": "arn:aws:securityhub:us-east-1:338057626643:product-subscription/prowler/prowler"
+}
+PRODUCTSUBSCRIPTIONS	arn:aws:securityhub:us-east-1:338057626643:product-subscription/prowler/prowler
+Tạm tắt rule cspm-high-findings để không nhận hàng chục email.
+== Quét và gửi finding FAIL lên Security Hub (Prowler tự lưu trữ finding cũ không còn lỗi) – 10-30 phút
+Sending findings to AWS Security Hub, please wait...
+140 findings sent to AWS Security Hub!
+Archiving previous findings in AWS Security Hub, please wait...
+No findings archived in AWS Security Hub.
+Compliance Status of ASD_ESSENTIAL_EIGHT_AWS Framework:
+Đã bật lại rule cspm-high-findings.
+== Insight trên Security Hub: 'CSPM-Prowler: FAIL theo mức độ'
+Mở console: Security Hub CSPM > Insights > Custom insights > CSPM-Prowler: FAIL theo muc do (chụp ảnh).
+== Đẩy số FAIL theo mức độ lên CloudWatch (dashboard CSPM-Prowler)
+critical: 2
+high: 35
+medium: 65
+low: 38
+Xem: CloudWatch > Metrics > CSPM/Prowler

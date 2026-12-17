@@ -1,0 +1,27 @@
+================ MINH CHỨNG ================
+338057626643	arn:aws:sts::338057626643:assumed-role/voclabs/user5695668=24110181@student.hcmute.edu.vn
+Region: us-east-1
+Giờ:    17/12/2026 20:06:37 (giờ VN)
+============================================
+  [OK]     Account 338057626643 khớp OWNER=24110181 (Lê Quang Duy)
+  Lỗi của bạn: 1 3 4 15 13 7
+{
+    "BucketArn": "arn:aws:s3:::prowler-reports-338057626643",
+    "BucketRegion": "us-east-1",
+    "AccessPointAlias": false
+}
+  [OK]     Bucket báo cáo prowler-reports-338057626643 có
+{
+    "BucketArn": "arn:aws:s3:::cspm-archive-338057626643",
+    "BucketRegion": "us-east-1",
+    "AccessPointAlias": false
+}
+  [OK]     Bucket cspm-archive-338057626643 có (nhận log trail, access log)
+  [OK]     Security Hub CSPM đang bật
+  [CHÚ Ý]  Chưa bật nhận findings Prowler (bước 'sh truoc' sẽ bật)
+  [OK]     AWS Config đang ghi
+  Tài nguyên thử: cspm-bad-sg=sg-0172c8c2faeea3f31 | cspm-target=i-03b741f2b286539ef	running | runner=i-09df15ab3ff8ee2fa	running
+  Volume chưa mã hóa: vol-015187eeb77526882	vol-01b8eedc9f006d868
+  [CHÚ Ý]  Không có test-resources.env: remediate.sh tự tìm theo tên (cspm-bad-sg, cspm-target)
+  [OK]     Prowler Prowler 5.54.0 (latest is 5.55.0, upgrade for the latest features)
+  [OK]     Home còn 502 MB

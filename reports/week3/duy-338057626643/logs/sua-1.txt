@@ -1,0 +1,48 @@
+================ MINH CHỨNG ================
+338057626643	arn:aws:sts::338057626643:assumed-role/voclabs/user5695668=24110181@student.hcmute.edu.vn
+Region: us-east-1
+Giờ:    17/12/2026 20:20:24 (giờ VN)
+============================================
+
+########## Lỗi số 1 ##########
+================ MINH CHỨNG ================
+338057626643	arn:aws:sts::338057626643:assumed-role/voclabs/user5695668=24110181@student.hcmute.edu.vn
+Region: us-east-1
+Giờ:    17/12/2026 20:20:28 (giờ VN)
+============================================
+SG: sg-0172c8c2faeea3f31 (cspm-bad-sg)
+--------------------------------------
+|       DescribeSecurityGroups       |
++-----+-------+-------+--------------+
+|  tcp|  22   |  22   |  0.0.0.0/0   |
+|  tcp|  3389 |  3389 |  0.0.0.0/0   |
++-----+-------+-------+--------------+
+{
+    "Return": true,
+    "RevokedSecurityGroupRules": [
+        {
+            "SecurityGroupRuleId": "sgr-02c7ff961a5a003fd",
+            "GroupId": "sg-0172c8c2faeea3f31",
+            "IsEgress": false,
+            "IpProtocol": "tcp",
+            "FromPort": 22,
+            "ToPort": 22,
+            "CidrIpv4": "0.0.0.0/0"
+        }
+    ]
+}
+{
+    "Return": true,
+    "RevokedSecurityGroupRules": [
+        {
+            "SecurityGroupRuleId": "sgr-07cd4e4ea133eec44",
+            "GroupId": "sg-0172c8c2faeea3f31",
+            "IsEgress": false,
+            "IpProtocol": "tcp",
+            "FromPort": 3389,
+            "ToPort": 3389,
+            "CidrIpv4": "0.0.0.0/0"
+        }
+    ]
+}
+-- SAU (không còn rule 22/3389 từ 0.0.0.0/0):

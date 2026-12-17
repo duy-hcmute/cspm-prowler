@@ -1,0 +1,38 @@
+================ MINH CHỨNG ================
+338057626643	arn:aws:sts::338057626643:assumed-role/voclabs/user5695668=24110181@student.hcmute.edu.vn
+Region: us-east-1
+Giờ:    17/12/2026 20:07:26 (giờ VN)
+============================================
+Quét riêng 10 check của lỗi: 1 3 4 15 13 7
+  · Scanning unused services and resources: False
+
+Executing 10 checks, please wait...
+-> Scan completed! |▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉| 10/10 [100%] in 11.6s 
+
+Overview Results:
+╭────────────────────┬───────────────────┬────────────────╮
+│ 63.16% (12) Failed │ 36.84% (7) Passed │ 0.0% (0) Muted │
+╰────────────────────┴───────────────────┴────────────────╯
+
+Account 338057626643 Scan Results (severity columns are for fails only):
+╭────────────┬────────────┬──────────┬────────────┬────────┬──────────┬───────┬─────────╮
+│ Provider   │ Service    │ Status   │   Critical │   High │   Medium │   Low │   Muted │
+├────────────┼────────────┼──────────┼────────────┼────────┼──────────┼───────┼─────────┤
+│ aws        │ cloudtrail │ FAIL (1) │          0 │      1 │        0 │     0 │       0 │
+├────────────┼────────────┼──────────┼────────────┼────────┼──────────┼───────┼─────────┤
+│ aws        │ ec2        │ FAIL (8) │          2 │      6 │        0 │     0 │       0 │
+├────────────┼────────────┼──────────┼────────────┼────────┼──────────┼───────┼─────────┤
+│ aws        │ s3         │ FAIL (3) │          0 │      0 │        3 │     0 │       0 │
+╰────────────┴────────────┴──────────┴────────────┴────────┴──────────┴───────┴─────────╯
+* You only see here those services that contains resources.
+
+Detailed results are in:
+ - CSV: /tmp/out-t3-truoc/tuan3-truoc-24110181.csv
+ - HTML: /tmp/out-t3-truoc/tuan3-truoc-24110181.html
+Báo cáo HTML: s3://prowler-reports-338057626643/tuan3/24110181/scan-truoc/tuan3-truoc-24110181.html
+=> Lỗi 1: 4 FAIL, 4 PASS
+=> Lỗi 3: 1 FAIL, 1 PASS
+=> Lỗi 4: 1 FAIL, 0 PASS
+=> Lỗi 15: 2 FAIL, 1 PASS
+=> Lỗi 13: 1 FAIL, 0 PASS
+=> Lỗi 7: 3 FAIL, 1 PASS

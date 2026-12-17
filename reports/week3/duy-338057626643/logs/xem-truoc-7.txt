@@ -1,0 +1,11 @@
+================ MINH CHỨNG ================
+338057626643	arn:aws:sts::338057626643:assumed-role/voclabs/user5695668=24110181@student.hcmute.edu.vn
+Region: us-east-1
+Giờ:    17/12/2026 20:11:43 (giờ VN)
+============================================
+Lỗi số 7: Bật versioning bucket (gồm bucket báo cáo)  (TRƯỚC khi sửa)
+  FAIL  medium   s3_bucket_object_versioning                                config-bucket-338057626643
+  PASS  medium   s3_bucket_object_versioning                                cspm-archive-338057626643
+  FAIL  medium   s3_bucket_object_versioning                                cspm-test-338057626643
+  FAIL  medium   s3_bucket_object_versioning                                prowler-reports-338057626643
+=> Lỗi 7: 3 FAIL, 1 PASS

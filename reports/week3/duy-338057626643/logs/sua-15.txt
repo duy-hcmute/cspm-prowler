@@ -1,0 +1,38 @@
+================ MINH CHỨNG ================
+338057626643	arn:aws:sts::338057626643:assumed-role/voclabs/user5695668=24110181@student.hcmute.edu.vn
+Region: us-east-1
+Giờ:    17/12/2026 20:23:25 (giờ VN)
+============================================
+
+########## Lỗi số 15 ##########
+================ MINH CHỨNG ================
+338057626643	arn:aws:sts::338057626643:assumed-role/voclabs/user5695668=24110181@student.hcmute.edu.vn
+Region: us-east-1
+Giờ:    17/12/2026 20:23:30 (giờ VN)
+============================================
+--------------------------------------------------------------------------------------------------------------
+|                                               DescribeVolumes                                              |
++-----------------------+------------+--------+----------------------+-------------+-------------------------+
+|  vol-015187eeb77526882|  available |  False |  None                |  None       |  cspm-test-unencrypted  |
+|  vol-01b8eedc9f006d868|  in-use    |  False |  i-03b741f2b286539ef |  /dev/xvda  |  None                   |
++-----------------------+------------+--------+----------------------+-------------+-------------------------+
+Các volume trên sẽ được thay bằng bản mã hóa rồi XÓA bản cũ (không hoàn tác). Máy gắn volume sẽ bị dừng vài phút.
+Gõ yes để tiếp tục: == vol-015187eeb77526882 (us-east-1c) gắn vào: None None
+   snapshot snap-0c7782ad1955879c8 xong
+   volume mã hóa mới vol-027d248d101e3374a
+   đã xóa volume cũ vol-015187eeb77526882
+== vol-01b8eedc9f006d868 (us-east-1c) gắn vào: i-03b741f2b286539ef /dev/xvda
+   đã dừng i-03b741f2b286539ef
+   snapshot snap-04db06dd3229575bc xong
+   volume mã hóa mới vol-00f6c98c5959efa48
+   đã thay ổ /dev/xvda của i-03b741f2b286539ef bằng vol-00f6c98c5959efa48
+   đã bật lại i-03b741f2b286539ef
+   đã xóa volume cũ vol-01b8eedc9f006d868
+-- SAU: volume chưa mã hóa còn lại:
+------------------------------------------------
+|                DescribeVolumes               |
++------------------------+-------+-------------+
+|  vol-01b20d02e958f22e2 |  True |  in-use     |
+|  vol-00f6c98c5959efa48 |  True |  in-use     |
+|  vol-027d248d101e3374a |  True |  available  |
++------------------------+-------+-------------+

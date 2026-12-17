@@ -1,0 +1,24 @@
+================ MINH CHỨNG ================
+338057626643	arn:aws:sts::338057626643:assumed-role/voclabs/user5695668=24110181@student.hcmute.edu.vn
+Region: us-east-1
+Giờ:    17/12/2026 20:29:06 (giờ VN)
+============================================
+
+########## Lỗi số 13 ##########
+================ MINH CHỨNG ================
+338057626643	arn:aws:sts::338057626643:assumed-role/voclabs/user5695668=24110181@student.hcmute.edu.vn
+Region: us-east-1
+Giờ:    17/12/2026 20:29:10 (giờ VN)
+============================================
+{
+    "BucketArn": "arn:aws:s3:::cspm-archive-338057626643",
+    "BucketRegion": "us-east-1",
+    "AccessPointAlias": false
+}
+cspm-trail	True	True
+True	None
+-------------------------------------------------------------
+|                      DescribeTrails                       |
++------------+-------+-------+------------------------------+
+|  cspm-trail|  True |  True |  cspm-archive-338057626643   |
++------------+-------+-------+------------------------------+
