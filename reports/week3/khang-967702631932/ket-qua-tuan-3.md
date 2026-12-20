@@ -64,7 +64,7 @@ Không tìm thấy chính sách mật khẩu tùy chỉnh và role `cspm-support
 Thời lượng script đã làm tròn, không đại diện cho số giờ làm việc cá nhân. Gói dữ liệu gốc trên AWS là `tuan3/24110238/final.zip` trong bucket báo cáo. SHA-256 của ZIP đã kiểm tra bằng unzip là `6569faf19518c0f2c10fa43e2c5a592d0087958f83213fc79fc987a37cd73236`.
 
 ## 5. Minh chứng
-
+- [Video demo mục 14 (IMDSv2) và 6 (S3 Block Public Access)](https://drive.google.com/file/d/1jNMSXx2oNGB1ASluG-FMC0TWqsOy9Wf1/view?usp=sharing)
 ### Trước khi sửa
 
 **Điểm trước sửa**
@@ -182,3 +182,5 @@ Thời lượng script đã làm tròn, không đại diện cho số giờ làm
 **Giao log VPC, tệp ZIP và trạng thái cảnh báo**
 
 ![k_t3_s3_cuoi](https://github.com/user-attachments/assets/26d090d8-bd11-430b-8c97-c9e4af660c36)
+
+
