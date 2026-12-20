@@ -28,6 +28,13 @@ Mỗi thành viên tự commit bằng tài khoản của mình (Lê Quang Duy: d
 - Phân loại **24 lỗi** (mỗi người 12): 14 Sửa được, 4 Learner Lab chặn, 6 Chấp nhận rủi ro.
 - Chi tiết: [reports/week2/README.md](reports/week2/README.md), ảnh: [evidence/week2/README.md](evidence/week2/README.md), nhật ký giờ làm: [docs/worklogs/week-02/worklog.md](docs/worklogs/week-02/worklog.md).
 
+## Kết quả tuần 3 (18/12–25/12/2026)
+
+- Tài khoản chính (Duy): sửa lỗi 1, 3, 4, 15, 13 (8 lỗi) và 7 (versioning bucket báo cáo) bằng `remediate.sh` → 12 FAIL về 0. Quét lại trên EC2 runner: **458 kết quả, 129 FAIL** (tuần 2: 140), Critical 2 → 0. Security Hub CSPM **83%** (tuần 2: 81%), CIS 5.0.0 45%.
+- Tài khoản phụ (Khang): sửa lỗi 14, 6, 7, 8, 17, 9 → 13 FAIL còn 1. Quét lại: **393 kết quả, 123 FAIL** (tuần 2: 136), không có FAIL mới.
+- Findings Prowler đã đưa vào Security Hub CSPM (`--security-hub --send-sh-only-fails`), có insight và dashboard CloudWatch `CSPM-Prowler`; video demo lỗi 14, 6.
+- Chi tiết: [reports/week3/chi-tiet-tuan-3.md](reports/week3/chi-tiet-tuan-3.md), ảnh: [evidence/week3/README.md](evidence/week3/README.md), nhật ký giờ làm: [docs/worklogs/week-03/worklog.md](docs/worklogs/week-03/worklog.md).
+
 ## Cấu trúc thư mục
 
 ```
@@ -47,17 +54,18 @@ cspm-prowler/
 │   ├── publish-metrics.sh        # Đẩy số FAIL lên CloudWatch (namespace CSPM/Prowler)
 │   ├── remediate.sh              # Sửa lỗi theo số, in trạng thái trước/sau (tuần 3)
 │   ├── tuan2.sh                  # Chạy các việc tuần 2 theo mạch
+│   ├── tuan3.sh                  # Chạy các bước tuần 3: quét trước/sau, sửa, Security Hub, quét lại
 │   └── cleanup.sh                # Dọn tài nguyên thử (tuần 4)
 ├── iac/cspm-foundation.yaml      # CloudFormation: bucket lưu trữ, SNS, EventBridge, CloudWatch
 ├── docs/
 │   ├── architecture/             # Sơ đồ kiến trúc (draw.io, PNG)
 │   ├── research.md               # Tìm hiểu Security Hub CSPM, Config, CloudWatch, EventBridge, SNS
 │   ├── guidelines/               # Quy ước đặt tên và gắn tag
-│   ├── plans/week-01, week-02/   # Kế hoạch và phân công từng tuần
-│   ├── worklogs/week-01, week-02/ # Nhật ký giờ làm từng tuần
+│   ├── plans/week-01..week-03/   # Kế hoạch và phân công từng tuần
+│   ├── worklogs/week-01..week-03/ # Nhật ký giờ làm từng tuần
 │   └── test-resources.md         # Danh sách tài nguyên lỗi có chủ đích
-├── evidence/week1/, week2/       # Ảnh minh chứng từng tuần, tách theo tài khoản
-├── reports/week1/, week2/        # Kết quả quét, đối chiếu, bảng phân loại lỗi
+├── evidence/week1/..week3/       # Ảnh minh chứng từng tuần, tách theo tài khoản
+├── reports/week1/..week3/        # Kết quả quét, đối chiếu, bảng phân loại lỗi
 └── AI-USAGE.md                   # Khai báo sử dụng AI
 ```
 
@@ -86,7 +94,7 @@ aws cloudformation deploy --stack-name cspm-foundation --template-file iac/cspm-
 | --- | --- | --- |
 | 1 | 04/12–11/12 | Kiến trúc, bucket báo cáo, cài Prowler, bật Security Hub CSPM và Config, quét baseline |
 | 2 | 11/12–18/12 | EC2 runner, phân loại ≥ 20 lỗi, đối chiếu Prowler với Security Hub (CIS 5.0.0) |
-| 3 | 18/12–25/12 | Sửa ≥ 10 lỗi, đưa findings vào Security Hub, giám sát |
+| 3 | 18/12–25/12 | Sửa 14 lỗi bằng remediate.sh, đưa findings vào Security Hub CSPM, dashboard, quét lại (đã nộp 21/12) |
 | 4 | 25/12–01/01 | Quét lại, so sánh trước/sau, chi phí, dọn dẹp, báo cáo cuối |
 
 Khai báo dùng AI: [AI-USAGE.md](AI-USAGE.md).
