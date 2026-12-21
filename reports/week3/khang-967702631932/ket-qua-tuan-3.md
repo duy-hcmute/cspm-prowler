@@ -42,7 +42,7 @@ Số kết quả giảm 9, nên mức giảm FAIL không đồng nghĩa có thê
 
 **Lưu ý CloudWatch.** Một tệp CSV được ghi nối hai lần quét, tạo điểm cộng dồn 2 Critical, 66 High, 107 Medium và 72 Low. Đã lưu bản gốc riêng, tách 393 kết quả mới nhất và cập nhật CSV trên S3. Khi đọc biểu đồ, loại điểm cộng dồn này. Số cuối đúng theo lần quét độc lập là 1, 33, 53, 36.
 
-**Điểm Console tại lúc kiểm tra.** Security Hub 82%, FSBP 88%, CIS v1.2.0 13%. Chưa ghi nhận tăng điểm. CIS v5.0.0 thuộc tài khoản chính của Duy. Cần đọc lại điểm sau 12–24 giờ.
+**Điểm Console tại lúc kiểm tra.** Security Hub 82%, FSBP 88%, CIS v1.2.0 13%. Chưa ghi nhận tăng điểm. CIS v5.0.0 thuộc tài khoản chính của Duy. [Kết quả kiểm tra lại ngày 21/12](#6-điểm-security-hub-ngày-21122026).
 
 ## 3. Quyền Learner Lab
 
@@ -183,4 +183,20 @@ Thời lượng script đã làm tròn, không đại diện cho số giờ làm
 
 ![k_t3_s3_cuoi](https://github.com/user-attachments/assets/26d090d8-bd11-430b-8c97-c9e4af660c36)
 
+## 6. Điểm Security Hub ngày 21/12/2026
 
+Trên tài khoản `967702631932` tại `us-east-1`, điểm hiển thị ngày 21/12 giữ nguyên so với tối 20/12.
+
+| Chỉ số | 20/12 | 21/12 | Passed 21/12 | Failed 21/12 |
+|---|---:|---:|---:|---:|
+| Security Hub CSPM | 82% | 82% | 323 | 61 |
+| AWS Foundational Security Best Practices v1.0.0 | 88% | 88% | 322 | 36 |
+| CIS AWS Foundations Benchmark v1.2.0 | 13% | 13% | 5 | 30 |
+
+Cả hai tiêu chuẩn hiển thị “Updated 19 hours ago”. Ngày 21/12 là ngày kiểm tra trên Console. Chưa xác nhận AWS đã tính lại điểm sau lần sửa cuối. Prowler ghi nhận giảm 13 finding FAIL, trong khi điểm Security Hub phản ánh kết quả đánh giá các control.
+
+![k_t3_2112_Summary](https://github.com/user-attachments/assets/c77dd962-5315-49f1-bbfb-2b456ebdfb11)
+
+![k_t3_2112_FSBP](https://github.com/user-attachments/assets/8853bd39-976d-410b-aa3f-e46f293a4224)
+
+![k_t3_2112_CIS](https://github.com/user-attachments/assets/ff66a319-1759-4ac1-9835-dcd464ec7436)
