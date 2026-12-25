@@ -1,0 +1,117 @@
+Control FSBP,Kết quả,Check Prowler,Số tài nguyên FAIL (Security Hub)
+CloudTrail.1,Cả hai,cloudtrail_multi_region_enabled,1
+EC2.10,Cả hai,vpc_endpoint_for_ec2_enabled,1
+EC2.13,Cả hai,ec2_securitygroup_allow_ingress_from_internet_to_tcp_port_22,1
+EC2.14,Cả hai,ec2_securitygroup_allow_ingress_from_internet_to_tcp_port_3389,1
+EC2.15,Cả hai,vpc_subnet_no_public_ip_by_default,6
+EC2.3,Cả hai,ec2_ebs_volume_encryption,1
+EC2.7,Cả hai,ec2_ebs_default_encryption,1
+EC2.8,Cả hai,ec2_instance_imdsv2_enabled,1
+GuardDuty.1,Cả hai,guardduty_is_enabled,1
+IAM.7,Cả hai,"iam_password_policy_expires_passwords_within_90_days_or_less, iam_password_policy_lowercase, iam_password_policy_minimum_length_14, iam_password_policy_number, iam_password_policy_reuse_24, iam_password_policy_symbol, iam_password_policy_uppercase",1
+S3.13,Cả hai,s3_bucket_lifecycle_enabled,2
+S3.9,Cả hai,s3_bucket_server_access_logging_enabled,1
+SSM.1,Cả hai,ec2_instance_managed_by_ssm,1
+EC2.21,Chỉ Prowler,"ec2_networkacl_allow_ingress_tcp_port_22, ec2_networkacl_allow_ingress_tcp_port_3389",0
+EC2.28,Chỉ Prowler,ec2_ebs_volume_protected_by_backup_plan,0
+IAM.1,Chỉ Prowler,iam_aws_attached_policy_no_administrative_privileges,0
+IAM.10,Chỉ Prowler,"iam_password_policy_expires_passwords_within_90_days_or_less, iam_password_policy_lowercase, iam_password_policy_minimum_length_14, iam_password_policy_number, iam_password_policy_reuse_24, iam_password_policy_symbol, iam_password_policy_uppercase",0
+Lambda.3,Chỉ Prowler,awslambda_function_inside_vpc,0
+S3.15,Chỉ Prowler,s3_bucket_object_lock,0
+S3.17,Chỉ Prowler,s3_bucket_kms_encryption,0
+S3.20,Chỉ Prowler,s3_bucket_no_mfa_delete,0
+SNS.1,Chỉ Prowler,sns_topics_kms_encryption_at_rest_enabled,0
+Account.1,Chỉ Security Hub,,1
+CloudFormation.3,Chỉ Security Hub,,2
+CloudFormation.4,Chỉ Security Hub,,2
+CloudWatch.1,Chỉ Security Hub,,1
+CloudWatch.10,Chỉ Security Hub,,1
+CloudWatch.11,Chỉ Security Hub,,1
+CloudWatch.12,Chỉ Security Hub,,1
+CloudWatch.13,Chỉ Security Hub,,1
+CloudWatch.14,Chỉ Security Hub,,1
+CloudWatch.2,Chỉ Security Hub,,1
+CloudWatch.3,Chỉ Security Hub,,1
+CloudWatch.4,Chỉ Security Hub,,1
+CloudWatch.5,Chỉ Security Hub,,1
+CloudWatch.6,Chỉ Security Hub,,1
+CloudWatch.7,Chỉ Security Hub,,1
+CloudWatch.8,Chỉ Security Hub,,1
+CloudWatch.9,Chỉ Security Hub,,1
+Config.1,Chỉ Security Hub,,1
+EC2.172,Chỉ Security Hub,,1
+EC2.18,Chỉ Security Hub,,1
+EC2.182,Chỉ Security Hub,,1
+EC2.19,Chỉ Security Hub,,1
+EC2.2,Chỉ Security Hub,,1
+EC2.55,Chỉ Security Hub,,1
+EC2.56,Chỉ Security Hub,,1
+EC2.57,Chỉ Security Hub,,1
+EC2.58,Chỉ Security Hub,,1
+EC2.60,Chỉ Security Hub,,1
+IAM.11,Chỉ Security Hub,,1
+IAM.12,Chỉ Security Hub,,1
+IAM.13,Chỉ Security Hub,,1
+IAM.14,Chỉ Security Hub,,1
+IAM.15,Chỉ Security Hub,,1
+IAM.16,Chỉ Security Hub,,1
+IAM.17,Chỉ Security Hub,,1
+IAM.18,Chỉ Security Hub,,1
+IAM.6,Chỉ Security Hub,,1
+IAM.9,Chỉ Security Hub,,1
+Inspector.1,Chỉ Security Hub,,1
+Inspector.2,Chỉ Security Hub,,1
+Inspector.3,Chỉ Security Hub,,1
+Inspector.4,Chỉ Security Hub,,1
+Macie.1,Chỉ Security Hub,,1
+SSM.6,Chỉ Security Hub,,1
+SSM.7,Chỉ Security Hub,,1
+(không có),"Prowler, ngoài FSBP",awslambda_function_invoke_api_operations_cloudtrail_logging_enabled,
+(không có),"Prowler, ngoài FSBP",awslambda_function_no_dead_letter_queue,
+(không có),"Prowler, ngoài FSBP",backup_vaults_exist,
+(không có),"Prowler, ngoài FSBP",bedrockagentcore_payments_process_payment_role_separation,
+(không có),"Prowler, ngoài FSBP",cloudformation_stacks_termination_protection_enabled,
+(không có),"Prowler, ngoài FSBP",cloudtrail_bedrock_logging_enabled,
+(không có),"Prowler, ngoài FSBP",cloudtrail_multi_region_enabled_logging_management_events,
+(không có),"Prowler, ngoài FSBP",cloudtrail_s3_dataevents_read_enabled,
+(không có),"Prowler, ngoài FSBP",cloudtrail_s3_dataevents_write_enabled,
+(không có),"Prowler, ngoài FSBP",cloudwatch_changes_to_network_acls_alarm_configured,
+(không có),"Prowler, ngoài FSBP",cloudwatch_changes_to_network_gateways_alarm_configured,
+(không có),"Prowler, ngoài FSBP",cloudwatch_changes_to_network_route_tables_alarm_configured,
+(không có),"Prowler, ngoài FSBP",cloudwatch_changes_to_vpcs_alarm_configured,
+(không có),"Prowler, ngoài FSBP",cloudwatch_log_group_data_protection_policy_configured,
+(không có),"Prowler, ngoài FSBP",cloudwatch_log_group_kms_encryption_enabled,
+(không có),"Prowler, ngoài FSBP",cloudwatch_log_metric_filter_and_alarm_for_aws_config_configuration_changes_enabled,
+(không có),"Prowler, ngoài FSBP",cloudwatch_log_metric_filter_and_alarm_for_cloudtrail_configuration_changes_enabled,
+(không có),"Prowler, ngoài FSBP",cloudwatch_log_metric_filter_authentication_failures,
+(không có),"Prowler, ngoài FSBP",cloudwatch_log_metric_filter_aws_organizations_changes,
+(không có),"Prowler, ngoài FSBP",cloudwatch_log_metric_filter_disable_or_scheduled_deletion_of_kms_cmk,
+(không có),"Prowler, ngoài FSBP",cloudwatch_log_metric_filter_for_s3_bucket_policy_changes,
+(không có),"Prowler, ngoài FSBP",cloudwatch_log_metric_filter_policy_changes,
+(không có),"Prowler, ngoài FSBP",cloudwatch_log_metric_filter_root_usage,
+(không có),"Prowler, ngoài FSBP",cloudwatch_log_metric_filter_security_group_changes,
+(không có),"Prowler, ngoài FSBP",cloudwatch_log_metric_filter_sign_in_without_mfa,
+(không có),"Prowler, ngoài FSBP",cloudwatch_log_metric_filter_unauthorized_api_calls,
+(không có),"Prowler, ngoài FSBP",config_delegated_admin_and_org_aggregator_all_regions,
+(không có),"Prowler, ngoài FSBP",ec2_ebs_volume_snapshots_exists,
+(không có),"Prowler, ngoài FSBP",ec2_instance_detailed_monitoring_enabled,
+(không có),"Prowler, ngoài FSBP",ec2_instance_port_rdp_exposed_to_internet,
+(không có),"Prowler, ngoài FSBP",ec2_instance_port_ssh_exposed_to_internet,
+(không có),"Prowler, ngoài FSBP",ec2_networkacl_allow_ingress_any_port,
+(không có),"Prowler, ngoài FSBP",ec2_securitygroup_allow_ingress_from_internet_to_any_port,
+(không có),"Prowler, ngoài FSBP",guardduty_delegated_admin_enabled_all_regions,
+(không có),"Prowler, ngoài FSBP",iam_check_saml_providers_sts,
+(không có),"Prowler, ngoài FSBP",iam_inline_policy_allows_privilege_escalation,
+(không có),"Prowler, ngoài FSBP",iam_role_administratoraccess_policy,
+(không có),"Prowler, ngoài FSBP",iam_role_cross_service_confused_deputy_prevention,
+(không có),"Prowler, ngoài FSBP",iam_role_service_trust_restricts_source_to_account,
+(không có),"Prowler, ngoài FSBP",iam_securityaudit_role_created,
+(không có),"Prowler, ngoài FSBP",iam_support_role_created,
+(không có),"Prowler, ngoài FSBP",networkfirewall_in_all_vpc,
+(không có),"Prowler, ngoài FSBP",s3_bucket_cross_region_replication,
+(không có),"Prowler, ngoài FSBP",s3_bucket_event_notifications_enabled,
+(không có),"Prowler, ngoài FSBP",sagemaker_clarify_exists,
+(không có),"Prowler, ngoài FSBP",sagemaker_models_monitor_enabled,
+(không có),"Prowler, ngoài FSBP",sagemaker_models_registry_in_use,
+(không có),"Prowler, ngoài FSBP",vpc_different_regions,
+(không có),"Prowler, ngoài FSBP",vpc_subnet_separate_private_public,
