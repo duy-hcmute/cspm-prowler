@@ -1,0 +1,19 @@
+================ MINH CHỨNG ================
+338057626643	arn:aws:sts::338057626643:assumed-role/LabRole/i-09df15ab3ff8ee2fa
+Region: us-east-1
+Giờ:    26/12/2026 08:02:32 (giờ VN)
+============================================
+================ MINH CHỨNG ================
+338057626643	arn:aws:sts::338057626643:assumed-role/LabRole/i-09df15ab3ff8ee2fa
+Region: us-east-1
+Giờ:    26/12/2026 08:02:33 (giờ VN)
+============================================
+Số finding FAILED của Security Hub: 76
+Theo mức độ: {'HIGH': 10, 'CRITICAL': 4, 'LOW': 22, 'MEDIUM': 40}
+Số control khác nhau: 61
+Finding Security Hub FAILED: 76 (mọi chuẩn), 47 thuộc FSBP (33 control)
+Control FSBP cả hai cùng FAIL: 13
+Chỉ Prowler FAIL: 9   Chỉ Security Hub FAIL: 20
+Check Prowler FAIL không thuộc FSBP (Prowler phủ thêm): 47
+Đã ghi reports/compare.csv
+Kết quả: reports/week4/duy-338057626643/compare.csv (mở bằng Excel). Chụp: d_t4_sosanh.png

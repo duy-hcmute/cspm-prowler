@@ -1,0 +1,41 @@
+
+Mức độ;Trước;Sau;Giảm
+critical;2;0;2
+high;35;27;8
+medium;65;64;1
+low;38;38;0
+informational;0;0;0
+Tổng;140;129;11
+
+Đã hết FAIL (20):
+  cloudtrail_bedrock_logging_enabled  arn:aws:cloudtrail:us-east-1:338057626643:trail
+  cloudtrail_multi_region_enabled  arn:aws:cloudtrail:us-east-1:338057626643:trail
+  cloudtrail_multi_region_enabled_logging_management_events  arn:aws:cloudtrail:us-east-1:338057626643:trail
+  ec2_ebs_default_encryption  arn:aws:ec2:us-east-1:338057626643:volume
+  ec2_ebs_volume_encryption  arn:aws:ec2:us-east-1:338057626643:volume/vol-015187eeb77526882
+  ec2_ebs_volume_encryption  arn:aws:ec2:us-east-1:338057626643:volume/vol-01b8eedc9f006d868
+  ec2_ebs_volume_protected_by_backup_plan  arn:aws:ec2:us-east-1:338057626643:volume/vol-015187eeb77526882
+  ec2_ebs_volume_protected_by_backup_plan  arn:aws:ec2:us-east-1:338057626643:volume/vol-01b8eedc9f006d868
+  ec2_ebs_volume_snapshots_exists  arn:aws:ec2:us-east-1:338057626643:volume/vol-015187eeb77526882
+  ec2_ebs_volume_snapshots_exists  arn:aws:ec2:us-east-1:338057626643:volume/vol-01b8eedc9f006d868
+  ec2_instance_imdsv2_enabled  arn:aws:ec2:us-east-1:338057626643:instance/i-03b741f2b286539ef
+  ec2_instance_port_rdp_exposed_to_internet  arn:aws:ec2:us-east-1:338057626643:instance/i-03b741f2b286539ef
+  ec2_instance_port_ssh_exposed_to_internet  arn:aws:ec2:us-east-1:338057626643:instance/i-03b741f2b286539ef
+  ec2_securitygroup_allow_ingress_from_internet_to_any_port  arn:aws:ec2:us-east-1:338057626643:security-group/sg-0172c8c2faeea3f31
+  ec2_securitygroup_allow_ingress_from_internet_to_tcp_port_22  arn:aws:ec2:us-east-1:338057626643:security-group/sg-0172c8c2faeea3f31
+  ec2_securitygroup_allow_ingress_from_internet_to_tcp_port_3389  arn:aws:ec2:us-east-1:338057626643:security-group/sg-0172c8c2faeea3f31
+  s3_bucket_lifecycle_enabled  arn:aws:s3:::prowler-reports-338057626643
+  s3_bucket_object_versioning  arn:aws:s3:::config-bucket-338057626643
+  s3_bucket_object_versioning  arn:aws:s3:::cspm-test-338057626643
+  s3_bucket_object_versioning  arn:aws:s3:::prowler-reports-338057626643
+
+FAIL mới xuất hiện (9), cần giải thích trong báo cáo:
+  cloudtrail_bucket_requires_mfa_delete  arn:aws:cloudtrail:us-east-1:338057626643:trail/cspm-trail
+  cloudtrail_cloudwatch_logging_enabled  arn:aws:cloudtrail:us-east-1:338057626643:trail/cspm-trail
+  cloudtrail_insights_exist  arn:aws:cloudtrail:us-east-1:338057626643:trail/cspm-trail
+  cloudtrail_kms_encryption_enabled  arn:aws:cloudtrail:us-east-1:338057626643:trail/cspm-trail
+  cloudtrail_logs_s3_bucket_access_logging_enabled  arn:aws:cloudtrail:us-east-1:338057626643:trail/cspm-trail
+  ec2_ebs_volume_protected_by_backup_plan  arn:aws:ec2:us-east-1:338057626643:volume/vol-00f6c98c5959efa48
+  ec2_ebs_volume_protected_by_backup_plan  arn:aws:ec2:us-east-1:338057626643:volume/vol-027d248d101e3374a
+  ec2_ebs_volume_snapshots_exists  arn:aws:ec2:us-east-1:338057626643:volume/vol-00f6c98c5959efa48
+  ec2_ebs_volume_snapshots_exists  arn:aws:ec2:us-east-1:338057626643:volume/vol-027d248d101e3374a

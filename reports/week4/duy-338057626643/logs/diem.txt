@@ -1,0 +1,26 @@
+================ MINH CHỨNG ================
+338057626643	arn:aws:sts::338057626643:assumed-role/LabRole/i-09df15ab3ff8ee2fa
+Region: us-east-1
+Giờ:    26/12/2026 08:03:18 (giờ VN)
+============================================
+== Điểm Security Hub CSPM (đếm theo control; % chính xác xem console Security standards)
+--------------------------------------------------------------------------------------------------------
+|                                          GetEnabledStandards                                         |
++---------------------------------------------------------------------------------------------+--------+
+|  arn:aws:securityhub:::ruleset/cis-aws-foundations-benchmark/v/1.2.0                        |  READY |
+|  arn:aws:securityhub:us-east-1::standards/aws-foundational-security-best-practices/v/1.0.0  |  READY |
+|  arn:aws:securityhub:us-east-1::standards/cis-aws-foundations-benchmark/v/5.0.0             |  READY |
++---------------------------------------------------------------------------------------------+--------+
+aws-foundational-security-best-practices/v/1.0.0: control PASSED 325, FAILED 33 -> khoảng 90%
+cis-aws-foundations-benchmark/v/5.0.0: control PASSED 18, FAILED 17 -> khoảng 51%
+Config đánh giá lại lần cuối (rule cũ nhất):
+securityhub-athena-workgroup-logging-enabled-b82d80a8	2026-12-10T07:34:10.097000+00:00
+securityhub-ebs-snapshot-block-public-access-05754709	2026-12-10T07:34:09.836000+00:00
+securityhub-ecs-capacity-provider-termination-check-5bcf4e92	2026-12-10T07:34:09.612000+00:00
+securityhub-encrypted-volumes-fa529928	2026-12-17T13:28:36.050000+00:00
+securityhub-kms-key-policy-no-public-access-0894b2e7	2026-12-08T00:53:54.283000+00:00
+securityhub-rds-instance-subnet-igw-check-56fe4c46	2026-12-25T13:45:16.570000+00:00
+securityhub-s3-bucket-acl-prohibited-bd1b79e6	2026-12-17T13:44:06.799000+00:00
+securityhub-vpc-network-acl-unused-check-e47a1d1e	2026-12-10T07:34:09.677000+00:00
+Chụp: d_t4_diem.png (lệnh này) + console Security Hub CSPM > Summary và Security standards (d_t4_diem_console.png).
+Mốc trước đó: Duy 81% -> 83%, CIS 42% -> 45% (17-20/12); Khang 82% (20/12).

@@ -1,0 +1,5 @@
+Finding Security Hub FAILED: 76 (mọi chuẩn), 47 thuộc FSBP (33 control)
+Control FSBP cả hai cùng FAIL: 13
+Chỉ Prowler FAIL: 9   Chỉ Security Hub FAIL: 20
+Check Prowler FAIL không thuộc FSBP (Prowler phủ thêm): 47
+Đã ghi reports/compare.csv

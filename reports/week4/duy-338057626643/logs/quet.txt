@@ -1,0 +1,464 @@
+================ MINH CHỨNG ================
+338057626643	arn:aws:sts::338057626643:assumed-role/LabRole/i-09df15ab3ff8ee2fa
+Region: us-east-1
+Giờ:    26/12/2026 07:59:51 (giờ VN)
+============================================
+================ MINH CHỨNG ================
+338057626643	arn:aws:sts::338057626643:assumed-role/LabRole/i-09df15ab3ff8ee2fa
+Region: us-east-1
+Giờ:    26/12/2026 07:59:52 (giờ VN)
+============================================
+[1m-> [1mUsing the AWS credentials below:[0m[0m
+[1m[0m  · AWS-CLI Profile: [33mdefault[0m[1m[0m
+[1m[0m  · AWS Regions: [33mus-east-1[0m[1m[0m
+[1m[0m  · AWS Account: [33m338057626643[0m[1m[0m
+[1m[0m  · User Id: [33mAROAU5NOOAQJTBAFIQQ6G:i-09df15ab3ff8ee2fa[0m[1m[0m
+[1m[0m  · Caller Identity ARN: [33marn:aws:sts::338057626643:assumed-role/LabRole/i-09df15ab3ff8ee2fa[0m[1m[0m
+
+[1m-> [1mUsing the following configuration:[0m[0m
+[1m[0m  · Config File: [33m/home/ec2-user/.local/share/uv/tools/prowler/lib/python3.12/site-packages/prowler/config/config.yaml[0m[1m[0m
+[1m[0m  · Mutelist File: [33m/home/ec2-user/.local/share/uv/tools/prowler/lib/python3.12/site-packages/prowler/config/aws_mutelist.yaml[0m[1m[0m
+[1m[0m  · Scanning unused services and resources: [33mFalse[0m[1m[0m
+
+[1mExecuting 680 checks, please wait...[0m
+-> [32mScan completed![0m |▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉▉| 680/680 [100%] in 54.3s 
+
+Overview Results:
+╭─────────────────────┬─────────────────────┬────────────────╮
+│ [31m28.17% (129) Failed[0m │ [32m65.28% (299) Passed[0m │ [38;5;208m0.0% (0) Muted[0m │
+╰─────────────────────┴─────────────────────┴────────────────╯
+
+Account [33m338057626643[0m Scan Results (severity columns are for fails only):
+╭────────────┬──────────────────┬───────────┬────────────┬────────┬──────────┬───────┬─────────╮
+│ Provider   │ Service          │ Status    │   Critical │   High │   Medium │   Low │   Muted │
+├────────────┼──────────────────┼───────────┼────────────┼────────┼──────────┼───────┼─────────┤
+│ aws        │ account          │ [32mPASS (0)[0m  │          [91m0[0m │      [31m0[0m │        [33m0[0m │     [34m0[0m │       [38;5;208m0[0m │
+├────────────┼──────────────────┼───────────┼────────────┼────────┼──────────┼───────┼─────────┤
+│ aws        │ awslambda        │ [31mFAIL (15)[0m │          [91m0[0m │      [31m0[0m │        [33m5[0m │    [34m10[0m │       [38;5;208m0[0m │
+├────────────┼──────────────────┼───────────┼────────────┼────────┼──────────┼───────┼─────────┤
+│ aws        │ backup           │ [31mFAIL (1)[0m  │          [91m0[0m │      [31m0[0m │        [33m0[0m │     [34m1[0m │       [38;5;208m0[0m │
+├────────────┼──────────────────┼───────────┼────────────┼────────┼──────────┼───────┼─────────┤
+│ aws        │ bedrock          │ [32mPASS (3)[0m  │          [91m0[0m │      [31m0[0m │        [33m0[0m │     [34m0[0m │       [38;5;208m0[0m │
+├────────────┼──────────────────┼───────────┼────────────┼────────┼──────────┼───────┼─────────┤
+│ aws        │ bedrockagentcore │ [32mPASS (3)[0m  │          [91m0[0m │      [31m0[0m │        [33m0[0m │     [34m0[0m │       [38;5;208m0[0m │
+├────────────┼──────────────────┼───────────┼────────────┼────────┼──────────┼───────┼─────────┤
+│ aws        │ cloudformation   │ [31mFAIL (2)[0m  │          [91m0[0m │      [31m0[0m │        [33m2[0m │     [34m0[0m │       [38;5;208m0[0m │
+├────────────┼──────────────────┼───────────┼────────────┼────────┼──────────┼───────┼─────────┤
+│ aws        │ cloudtrail       │ [31mFAIL (7)[0m  │          [91m0[0m │      [31m0[0m │        [33m3[0m │     [34m4[0m │       [38;5;208m0[0m │
+├────────────┼──────────────────┼───────────┼────────────┼────────┼──────────┼───────┼─────────┤
+│ aws        │ cloudwatch       │ [31mFAIL (21)[0m │          [91m0[0m │      [31m3[0m │       [33m18[0m │     [34m0[0m │       [38;5;208m0[0m │
+├────────────┼──────────────────┼───────────┼────────────┼────────┼──────────┼───────┼─────────┤
+│ aws        │ config           │ [31mFAIL (1)[0m  │          [91m0[0m │      [31m1[0m │        [33m0[0m │     [34m0[0m │       [38;5;208m0[0m │
+├────────────┼──────────────────┼───────────┼────────────┼────────┼──────────┼───────┼─────────┤
+│ aws        │ ec2              │ [31mFAIL (17)[0m │          [91m0[0m │      [31m6[0m │        [33m9[0m │     [34m2[0m │       [38;5;208m0[0m │
+├────────────┼──────────────────┼───────────┼────────────┼────────┼──────────┼───────┼─────────┤
+│ aws        │ emr              │ [32mPASS (1)[0m  │          [91m0[0m │      [31m0[0m │        [33m0[0m │     [34m0[0m │       [38;5;208m0[0m │
+├────────────┼──────────────────┼───────────┼────────────┼────────┼──────────┼───────┼─────────┤
+│ aws        │ eventbridge      │ [32mPASS (2)[0m  │          [91m0[0m │      [31m0[0m │        [33m0[0m │     [34m0[0m │       [38;5;208m0[0m │
+├────────────┼──────────────────┼───────────┼────────────┼────────┼──────────┼───────┼─────────┤
+│ aws        │ guardduty        │ [31mFAIL (2)[0m  │          [91m0[0m │      [31m2[0m │        [33m0[0m │     [34m0[0m │       [38;5;208m0[0m │
+├────────────┼──────────────────┼───────────┼────────────┼────────┼──────────┼───────┼─────────┤
+│ aws        │ iam              │ [31mFAIL (22)[0m │          [91m0[0m │     [31m11[0m │        [33m7[0m │     [34m4[0m │       [38;5;208m0[0m │
+├────────────┼──────────────────┼───────────┼────────────┼────────┼──────────┼───────┼─────────┤
+│ aws        │ kms              │ [32mPASS (0)[0m  │          [91m0[0m │      [31m0[0m │        [33m0[0m │     [34m0[0m │       [38;5;208m0[0m │
+├────────────┼──────────────────┼───────────┼────────────┼────────┼──────────┼───────┼─────────┤
+│ aws        │ networkfirewall  │ [31mFAIL (1)[0m  │          [91m0[0m │      [31m0[0m │        [33m1[0m │     [34m0[0m │       [38;5;208m0[0m │
+├────────────┼──────────────────┼───────────┼────────────┼────────┼──────────┼───────┼─────────┤
+│ aws        │ s3               │ [31mFAIL (30)[0m │          [91m0[0m │      [31m1[0m │       [33m15[0m │    [34m14[0m │       [38;5;208m0[0m │
+├────────────┼──────────────────┼───────────┼────────────┼────────┼──────────┼───────┼─────────┤
+│ aws        │ sagemaker        │ [31mFAIL (3)[0m  │          [91m0[0m │      [31m0[0m │        [33m0[0m │     [34m3[0m │       [38;5;208m0[0m │
+├────────────┼──────────────────┼───────────┼────────────┼────────┼──────────┼───────┼─────────┤
+│ aws        │ securityhub      │ [32mPASS (1)[0m  │          [91m0[0m │      [31m0[0m │        [33m0[0m │     [34m0[0m │       [38;5;208m0[0m │
+├────────────┼──────────────────┼───────────┼────────────┼────────┼──────────┼───────┼─────────┤
+│ aws        │ sns              │ [31mFAIL (2)[0m  │          [91m0[0m │      [31m2[0m │        [33m0[0m │     [34m0[0m │       [38;5;208m0[0m │
+├────────────┼──────────────────┼───────────┼────────────┼────────┼──────────┼───────┼─────────┤
+│ aws        │ vpc              │ [31mFAIL (5)[0m  │          [91m0[0m │      [31m1[0m │        [33m4[0m │     [34m0[0m │       [38;5;208m0[0m │
+╰────────────┴──────────────────┴───────────┴────────────┴────────┴──────────┴───────┴─────────╯
+[1m* You only see here those services that contains resources.[0m
+
+Detailed results are in:
+ - JSON-OCSF: /tmp/out-final-ec2/final-ec2.ocsf.json
+ - CSV: /tmp/out-final-ec2/final-ec2.csv
+ - HTML: /tmp/out-final-ec2/final-ec2.html
+
+Compliance Status of [33mASD_ESSENTIAL_EIGHT_AWS[0m Framework:
+╭──────────────────┬──────────────────┬────────────────╮
+│ [31m23.08% (24) FAIL[0m │ [32m76.92% (80) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴──────────────────┴────────────────╯
+
+Compliance Status of [33mAWS_ACCOUNT_SECURITY_ONBOARDING_AWS[0m Framework:
+╭──────────────────┬──────────────────┬────────────────╮
+│ [31m51.28% (20) FAIL[0m │ [32m48.72% (19) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴──────────────────┴────────────────╯
+
+Compliance Status of [33mAWS_AUDIT_MANAGER_CONTROL_TOWER_GUARDRAILS_AWS[0m Framework:
+╭─────────────────┬──────────────────┬────────────────╮
+│ [31m14.29% (4) FAIL[0m │ [32m85.71% (24) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰─────────────────┴──────────────────┴────────────────╯
+
+Compliance Status of [33mAWS_FOUNDATIONAL_SECURITY_BEST_PRACTICES_AWS[0m Framework:
+╭──────────────────┬──────────────────┬────────────────╮
+│ [31m34.23% (51) FAIL[0m │ [32m65.77% (98) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴──────────────────┴────────────────╯
+
+Compliance Status of [33mAWS_FOUNDATIONAL_TECHNICAL_REVIEW_AWS[0m Framework:
+╭──────────────────┬──────────────────┬────────────────╮
+│ [31m36.61% (41) FAIL[0m │ [32m63.39% (71) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴──────────────────┴────────────────╯
+
+Compliance Status of [33mAWS_WELL_ARCHITECTED_FRAMEWORK_RELIABILITY_PILLAR_AWS[0m Framework:
+╭─────────────────┬───────────────┬────────────────╮
+│ [31m100.0% (8) FAIL[0m │ [32m0.0% (0) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰─────────────────┴───────────────┴────────────────╯
+
+Compliance Status of [33mAWS_WELL_ARCHITECTED_FRAMEWORK_SECURITY_PILLAR_AWS[0m Framework:
+╭──────────────────┬───────────────────┬────────────────╮
+│ [31m31.67% (70) FAIL[0m │ [32m68.33% (151) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴───────────────────┴────────────────╯
+
+Compliance Status of [33mC5_AWS[0m Framework:
+╭──────────────────┬───────────────────┬────────────────╮
+│ [31m28.84% (92) FAIL[0m │ [32m71.16% (227) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴───────────────────┴────────────────╯
+
+Compliance Status of [33mCCC_AWS[0m Framework:
+╭──────────────────┬───────────────────┬────────────────╮
+│ [31m36.86% (87) FAIL[0m │ [32m63.14% (149) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴───────────────────┴────────────────╯
+
+Compliance Status of [33mCIS_1.4_AWS[0m Framework:
+╭──────────────────┬──────────────────┬────────────────╮
+│ [31m40.22% (37) FAIL[0m │ [32m59.78% (55) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴──────────────────┴────────────────╯
+
+Compliance Status of [33mCIS_1.5_AWS[0m Framework:
+╭──────────────────┬──────────────────┬────────────────╮
+│ [31m39.78% (37) FAIL[0m │ [32m60.22% (56) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴──────────────────┴────────────────╯
+
+Compliance Status of [33mCIS_2.0_AWS[0m Framework:
+╭──────────────────┬──────────────────┬────────────────╮
+│ [31m41.49% (39) FAIL[0m │ [32m58.51% (55) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴──────────────────┴────────────────╯
+
+Compliance Status of [33mCIS_3.0_AWS[0m Framework:
+╭──────────────────┬──────────────────┬────────────────╮
+│ [31m40.45% (36) FAIL[0m │ [32m59.55% (53) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴──────────────────┴────────────────╯
+
+Compliance Status of [33mCIS_4.0_AWS[0m Framework:
+╭──────────────────┬──────────────────┬────────────────╮
+│ [31m39.13% (36) FAIL[0m │ [32m60.87% (56) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴──────────────────┴────────────────╯
+
+Compliance Status of [33mCIS_5.0_AWS[0m Framework:
+╭──────────────────┬──────────────────┬────────────────╮
+│ [31m39.13% (36) FAIL[0m │ [32m60.87% (56) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴──────────────────┴────────────────╯
+
+Compliance Status of [33mCIS_6.0_AWS[0m Framework:
+╭──────────────────┬──────────────────┬────────────────╮
+│ [31m39.13% (36) FAIL[0m │ [32m60.87% (56) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴──────────────────┴────────────────╯
+
+Compliance Status of [33mCIS_7.0_AWS[0m Framework:
+╭──────────────────┬──────────────────┬────────────────╮
+│ [31m35.29% (36) FAIL[0m │ [32m64.71% (66) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴──────────────────┴────────────────╯
+
+Compliance Status of [33mCIS_CONTROLS_8.1[0m Framework:
+╭───────────────────┬───────────────────┬────────────────╮
+│ [31m29.65% (102) FAIL[0m │ [32m70.35% (242) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰───────────────────┴───────────────────┴────────────────╯
+
+Compliance Status of [33mCISA_AWS[0m Framework:
+╭──────────────────┬──────────────────┬────────────────╮
+│ [31m23.73% (28) FAIL[0m │ [32m76.27% (90) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴──────────────────┴────────────────╯
+
+Compliance Status of [33mCMMC_2.0[0m Framework:
+╭──────────────────┬──────────────────┬────────────────╮
+│ [31m28.35% (36) FAIL[0m │ [32m71.65% (91) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴──────────────────┴────────────────╯
+
+Compliance Status of [33mCSA_CCM_4.0[0m Framework:
+╭──────────────────┬───────────────────┬────────────────╮
+│ [31m44.55% (94) FAIL[0m │ [32m55.45% (117) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴───────────────────┴────────────────╯
+
+Compliance Status of [33mDORA_2022_2554[0m Framework:
+╭──────────────────┬───────────────────┬────────────────╮
+│ [31m33.46% (85) FAIL[0m │ [32m66.54% (169) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴───────────────────┴────────────────╯
+
+Estado de Cumplimiento de [33mENS_RD2022_AWS[0m:
+╭───────────────────────┬─────────────────────┬────────────────╮
+│ [31m28.57% (40) NO CUMPLE[0m │ [32m71.43% (100) CUMPLE[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰───────────────────────┴─────────────────────┴────────────────╯
+
+Compliance Status of [33mFEDRAMP_20X_FRR_CLASS_C_2026[0m Framework:
+╭───────────────┬─────────────────┬────────────────╮
+│ [31m0.0% (0) FAIL[0m │ [32m100.0% (2) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰───────────────┴─────────────────┴────────────────╯
+
+Compliance Status of [33mFEDRAMP_20X_KSI_2026[0m Framework:
+╭──────────────────┬───────────────────┬────────────────╮
+│ [31m30.85% (87) FAIL[0m │ [32m69.15% (195) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴───────────────────┴────────────────╯
+
+Compliance Status of [33mFEDRAMP_LOW_REVISION_4_AWS[0m Framework:
+╭──────────────────┬──────────────────┬────────────────╮
+│ [31m27.84% (27) FAIL[0m │ [32m72.16% (70) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴──────────────────┴────────────────╯
+
+Compliance Status of [33mFEDRAMP_MODERATE_REVISION_4_AWS[0m Framework:
+╭──────────────────┬──────────────────┬────────────────╮
+│ [31m25.23% (28) FAIL[0m │ [32m74.77% (83) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴──────────────────┴────────────────╯
+
+Compliance Status of [33mFFIEC_AWS[0m Framework:
+╭──────────────────┬──────────────────┬────────────────╮
+│ [31m24.77% (27) FAIL[0m │ [32m75.23% (82) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴──────────────────┴────────────────╯
+
+Compliance Status of [33mGDPR_AWS[0m Framework:
+╭──────────────────┬──────────────────┬────────────────╮
+│ [31m39.74% (31) FAIL[0m │ [32m60.26% (47) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴──────────────────┴────────────────╯
+
+Compliance Status of [33mGXP_21_CFR_PART_11_AWS[0m Framework:
+╭──────────────────┬──────────────────┬────────────────╮
+│ [31m27.88% (29) FAIL[0m │ [32m72.12% (75) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴──────────────────┴────────────────╯
+
+Compliance Status of [33mGXP_EU_ANNEX_11_AWS[0m Framework:
+╭─────────────────┬──────────────────┬────────────────╮
+│ [31m34.78% (8) FAIL[0m │ [32m65.22% (15) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰─────────────────┴──────────────────┴────────────────╯
+
+Compliance Status of [33mHIPAA_AWS[0m Framework:
+╭──────────────────┬──────────────────┬────────────────╮
+│ [31m29.66% (35) FAIL[0m │ [32m70.34% (83) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴──────────────────┴────────────────╯
+
+Compliance Status of [33mISO27001_2013_AWS[0m Framework:
+╭──────────────────┬─────────────────┬────────────────╮
+│ [31m72.73% (24) FAIL[0m │ [32m27.27% (9) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴─────────────────┴────────────────╯
+
+Compliance Status of [33mISO27001_2022_AWS[0m Framework:
+╭─────────────────┬──────────────────┬────────────────╮
+│ [31m29.5% (77) FAIL[0m │ [32m70.5% (184) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰─────────────────┴──────────────────┴────────────────╯
+
+Compliance Status of [33mKISA_ISMS_P_2023_AWS[0m Framework:
+╭───────────────────┬───────────────────┬────────────────╮
+│ [31m30.26% (115) FAIL[0m │ [32m69.74% (265) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰───────────────────┴───────────────────┴────────────────╯
+
+Compliance Status of [33mKISA_ISMS_P_2023_KOREAN_AWS[0m Framework:
+╭───────────────────┬───────────────────┬────────────────╮
+│ [31m30.26% (115) FAIL[0m │ [32m69.74% (265) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰───────────────────┴───────────────────┴────────────────╯
+
+Compliance Status of [33mMITRE_ATTACK_AWS[0m Framework:
+╭──────────────────┬───────────────────┬────────────────╮
+│ [31m28.72% (56) FAIL[0m │ [32m71.28% (139) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴───────────────────┴────────────────╯
+
+Compliance Status of [33mNIS2_AWS[0m Framework:
+╭──────────────────┬──────────────────┬────────────────╮
+│ [31m46.85% (67) FAIL[0m │ [32m53.15% (76) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴──────────────────┴────────────────╯
+
+Compliance Status of [33mNIST_800_171_REVISION_2_AWS[0m Framework:
+╭──────────────────┬──────────────────┬────────────────╮
+│ [31m29.66% (35) FAIL[0m │ [32m70.34% (83) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴──────────────────┴────────────────╯
+
+Compliance Status of [33mNIST_800_53_REVISION_4_AWS[0m Framework:
+╭──────────────────┬──────────────────┬────────────────╮
+│ [31m25.23% (28) FAIL[0m │ [32m74.77% (83) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴──────────────────┴────────────────╯
+
+Compliance Status of [33mNIST_800_53_REVISION_5_AWS[0m Framework:
+╭──────────────────┬──────────────────┬────────────────╮
+│ [31m25.44% (29) FAIL[0m │ [32m74.56% (85) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴──────────────────┴────────────────╯
+
+Compliance Status of [33mNIST_CSF_1.1_AWS[0m Framework:
+╭─────────────────┬─────────────────┬────────────────╮
+│ [31m32.2% (38) FAIL[0m │ [32m67.8% (80) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰─────────────────┴─────────────────┴────────────────╯
+
+Compliance Status of [33mNIST_CSF_2.0_AWS[0m Framework:
+╭──────────────────┬───────────────────┬────────────────╮
+│ [31m24.67% (56) FAIL[0m │ [32m75.33% (171) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴───────────────────┴────────────────╯
+
+Compliance Status of [33mPCI_3.2.1_AWS[0m Framework:
+╭──────────────────┬──────────────────┬────────────────╮
+│ [31m53.66% (44) FAIL[0m │ [32m46.34% (38) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴──────────────────┴────────────────╯
+
+Compliance Status of [33mPCI_4.0_AWS[0m Framework:
+╭──────────────────┬──────────────────┬────────────────╮
+│ [31m47.37% (54) FAIL[0m │ [32m52.63% (60) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴──────────────────┴────────────────╯
+
+Compliance Status of [33mPROWLER_THREATSCORE_AWS[0m Framework:
+╭──────────────────┬───────────────────┬────────────────╮
+│ [31m23.03% (41) FAIL[0m │ [32m76.97% (137) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴───────────────────┴────────────────╯
+
+Compliance Status of [33mRBI_CYBER_SECURITY_FRAMEWORK_AWS[0m Framework:
+╭──────────────────┬──────────────────┬────────────────╮
+│ [31m24.24% (24) FAIL[0m │ [32m75.76% (75) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴──────────────────┴────────────────╯
+
+Compliance Status of [33mSECNUMCLOUD_3.2_AWS[0m Framework:
+╭──────────────────┬───────────────────┬────────────────╮
+│ [31m36.46% (66) FAIL[0m │ [32m63.54% (115) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴───────────────────┴────────────────╯
+
+Compliance Status of [33mSOC2_AWS[0m Framework:
+╭──────────────────┬───────────────────┬────────────────╮
+│ [31m25.48% (53) FAIL[0m │ [32m74.52% (155) PASS[0m │ [38;5;208m0.0% (0) MUTED[0m │
+╰──────────────────┴───────────────────┴────────────────╯
+
+Detailed compliance results are in [33m/tmp/out-final-ec2/compliance/[0m
+
+
+real	1m24.433s
+user	0m38.492s
+sys	0m1.147s
+upload: out-final-ec2/accessdenied.txt to s3://prowler-reports-338057626643/final/ec2/accessdenied.txt
+Completed 0 Bytes/63.6 MiB (0 Bytes/s) with 60 file(s) remainingCompleted 312.8 KiB/63.6 MiB (2.5 MiB/s) with 60 file(s) remainingupload: out-final-ec2/compliance/final-ec2_asd_essential_eight_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_asd_essential_eight_aws.csv
+Completed 312.8 KiB/63.6 MiB (2.5 MiB/s) with 59 file(s) remainingCompleted 357.9 KiB/63.6 MiB (2.8 MiB/s) with 59 file(s) remainingupload: out-final-ec2/compliance/final-ec2_aws_account_security_onboarding_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_aws_account_security_onboarding_aws.csv
+Completed 357.9 KiB/63.6 MiB (2.8 MiB/s) with 58 file(s) remainingCompleted 613.1 KiB/63.6 MiB (4.8 MiB/s) with 58 file(s) remainingupload: out-final-ec2/compliance/final-ec2_aws_ai_security_framework_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_aws_ai_security_framework_aws.csv
+Completed 613.1 KiB/63.6 MiB (4.8 MiB/s) with 57 file(s) remainingCompleted 631.1 KiB/63.6 MiB (4.9 MiB/s) with 57 file(s) remainingupload: out-final-ec2/compliance/final-ec2_aws_audit_manager_control_tower_guardrails_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_aws_audit_manager_control_tower_guardrails_aws.csv
+Completed 631.1 KiB/63.6 MiB (4.9 MiB/s) with 56 file(s) remainingCompleted 804.1 KiB/63.6 MiB (6.3 MiB/s) with 56 file(s) remainingupload: out-final-ec2/compliance/final-ec2_aws_foundational_security_best_practices_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_aws_foundational_security_best_practices_aws.csv
+Completed 804.1 KiB/63.6 MiB (6.3 MiB/s) with 55 file(s) remainingCompleted 980.2 KiB/63.6 MiB (7.7 MiB/s) with 55 file(s) remainingupload: out-final-ec2/compliance/final-ec2_aws_foundational_technical_review_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_aws_foundational_technical_review_aws.csv
+Completed 980.2 KiB/63.6 MiB (7.7 MiB/s) with 54 file(s) remainingCompleted 992.7 KiB/63.6 MiB (7.0 MiB/s) with 54 file(s) remainingupload: out-final-ec2/compliance/final-ec2_aws_well_architected_framework_reliability_pillar_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_aws_well_architected_framework_reliability_pillar_aws.csv
+Completed 992.7 KiB/63.6 MiB (7.0 MiB/s) with 53 file(s) remainingCompleted 1.3 MiB/63.6 MiB (8.0 MiB/s) with 53 file(s) remaining  upload: out-final-ec2/compliance/final-ec2_cis_1.4_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_cis_1.4_aws.csv
+Completed 1.3 MiB/63.6 MiB (8.0 MiB/s) with 52 file(s) remainingCompleted 1.7 MiB/63.6 MiB (10.1 MiB/s) with 52 file(s) remainingupload: out-final-ec2/compliance/final-ec2_cis_2.0_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_cis_2.0_aws.csv
+Completed 1.7 MiB/63.6 MiB (10.1 MiB/s) with 51 file(s) remainingCompleted 2.1 MiB/63.6 MiB (12.0 MiB/s) with 51 file(s) remainingupload: out-final-ec2/compliance/final-ec2_cis_1.5_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_cis_1.5_aws.csv
+Completed 2.1 MiB/63.6 MiB (12.0 MiB/s) with 50 file(s) remainingCompleted 2.5 MiB/63.6 MiB (14.2 MiB/s) with 50 file(s) remainingupload: out-final-ec2/compliance/final-ec2_cis_6.0_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_cis_6.0_aws.csv
+Completed 2.5 MiB/63.6 MiB (14.2 MiB/s) with 49 file(s) remainingCompleted 3.2 MiB/63.6 MiB (18.2 MiB/s) with 49 file(s) remainingupload: out-final-ec2/compliance/final-ec2_aws_well_architected_framework_security_pillar_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_aws_well_architected_framework_security_pillar_aws.csv
+Completed 3.2 MiB/63.6 MiB (18.2 MiB/s) with 48 file(s) remainingCompleted 4.2 MiB/63.6 MiB (22.6 MiB/s) with 48 file(s) remainingupload: out-final-ec2/compliance/final-ec2_ccc_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_ccc_aws.csv
+Completed 4.2 MiB/63.6 MiB (22.6 MiB/s) with 47 file(s) remainingCompleted 4.6 MiB/63.6 MiB (24.3 MiB/s) with 47 file(s) remainingupload: out-final-ec2/compliance/final-ec2_cis_3.0_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_cis_3.0_aws.csv
+Completed 4.6 MiB/63.6 MiB (24.3 MiB/s) with 46 file(s) remainingCompleted 6.9 MiB/63.6 MiB (35.5 MiB/s) with 46 file(s) remainingupload: out-final-ec2/compliance/final-ec2_c5_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_c5_aws.csv
+Completed 6.9 MiB/63.6 MiB (35.5 MiB/s) with 45 file(s) remainingCompleted 7.3 MiB/63.6 MiB (36.5 MiB/s) with 45 file(s) remainingupload: out-final-ec2/compliance/final-ec2_cis_controls_8.1.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_cis_controls_8.1.csv
+Completed 7.3 MiB/63.6 MiB (36.5 MiB/s) with 44 file(s) remainingCompleted 7.7 MiB/63.6 MiB (38.3 MiB/s) with 44 file(s) remainingupload: out-final-ec2/compliance/final-ec2_cis_5.0_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_cis_5.0_aws.csv
+Completed 7.7 MiB/63.6 MiB (38.3 MiB/s) with 43 file(s) remainingCompleted 8.1 MiB/63.6 MiB (40.2 MiB/s) with 43 file(s) remainingupload: out-final-ec2/compliance/final-ec2_cis_4.0_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_cis_4.0_aws.csv
+Completed 8.1 MiB/63.6 MiB (40.2 MiB/s) with 42 file(s) remainingCompleted 8.3 MiB/63.6 MiB (39.7 MiB/s) with 42 file(s) remainingupload: out-final-ec2/compliance/final-ec2_cisa_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_cisa_aws.csv
+Completed 8.3 MiB/63.6 MiB (39.7 MiB/s) with 41 file(s) remainingCompleted 8.9 MiB/63.6 MiB (42.3 MiB/s) with 41 file(s) remainingupload: out-final-ec2/compliance/final-ec2_cmmc_2.0.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_cmmc_2.0.csv
+Completed 8.9 MiB/63.6 MiB (42.3 MiB/s) with 40 file(s) remainingCompleted 9.3 MiB/63.6 MiB (42.6 MiB/s) with 40 file(s) remainingupload: out-final-ec2/compliance/final-ec2_fedramp_20x_ksi_2026.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_fedramp_20x_ksi_2026.csv
+Completed 9.3 MiB/63.6 MiB (42.6 MiB/s) with 39 file(s) remainingCompleted 9.6 MiB/63.6 MiB (43.3 MiB/s) with 39 file(s) remainingupload: out-final-ec2/compliance/final-ec2_fedramp_20x_frr_class_c_2026.ocsf.json to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_fedramp_20x_frr_class_c_2026.ocsf.json
+Completed 9.6 MiB/63.6 MiB (43.3 MiB/s) with 38 file(s) remainingCompleted 12.6 MiB/63.6 MiB (55.9 MiB/s) with 38 file(s) remainingupload: out-final-ec2/compliance/final-ec2_cis_controls_8.1.ocsf.json to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_cis_controls_8.1.ocsf.json
+Completed 12.6 MiB/63.6 MiB (55.9 MiB/s) with 37 file(s) remainingCompleted 12.7 MiB/63.6 MiB (56.0 MiB/s) with 37 file(s) remainingupload: out-final-ec2/compliance/final-ec2_fedramp_20x_frr_class_c_2026.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_fedramp_20x_frr_class_c_2026.csv
+Completed 12.7 MiB/63.6 MiB (56.0 MiB/s) with 36 file(s) remainingCompleted 13.4 MiB/63.6 MiB (58.4 MiB/s) with 36 file(s) remainingupload: out-final-ec2/compliance/final-ec2_cis_7.0_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_cis_7.0_aws.csv
+Completed 13.4 MiB/63.6 MiB (58.4 MiB/s) with 35 file(s) remainingCompleted 13.8 MiB/63.6 MiB (58.7 MiB/s) with 35 file(s) remainingupload: out-final-ec2/compliance/final-ec2_ens_rd2022_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_ens_rd2022_aws.csv
+Completed 13.8 MiB/63.6 MiB (58.7 MiB/s) with 34 file(s) remainingCompleted 14.2 MiB/63.6 MiB (56.9 MiB/s) with 34 file(s) remainingupload: out-final-ec2/compliance/final-ec2_dora_2022_2554.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_dora_2022_2554.csv
+Completed 14.2 MiB/63.6 MiB (56.9 MiB/s) with 33 file(s) remainingCompleted 16.7 MiB/63.6 MiB (66.8 MiB/s) with 33 file(s) remainingupload: out-final-ec2/compliance/final-ec2_fedramp_20x_ksi_2026.ocsf.json to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_fedramp_20x_ksi_2026.ocsf.json
+Completed 16.7 MiB/63.6 MiB (66.8 MiB/s) with 32 file(s) remainingCompleted 17.4 MiB/63.6 MiB (67.4 MiB/s) with 32 file(s) remainingupload: out-final-ec2/compliance/final-ec2_csa_ccm_4.0.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_csa_ccm_4.0.csv
+Completed 17.4 MiB/63.6 MiB (67.4 MiB/s) with 31 file(s) remainingCompleted 17.6 MiB/63.6 MiB (68.1 MiB/s) with 31 file(s) remainingupload: out-final-ec2/compliance/final-ec2_fedramp_low_revision_4_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_fedramp_low_revision_4_aws.csv
+Completed 17.6 MiB/63.6 MiB (68.1 MiB/s) with 30 file(s) remainingCompleted 18.2 MiB/63.6 MiB (68.9 MiB/s) with 30 file(s) remainingupload: out-final-ec2/compliance/final-ec2_fedramp_moderate_revision_4_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_fedramp_moderate_revision_4_aws.csv
+Completed 18.2 MiB/63.6 MiB (68.9 MiB/s) with 29 file(s) remainingCompleted 18.5 MiB/63.6 MiB (70.1 MiB/s) with 29 file(s) remainingupload: out-final-ec2/compliance/final-ec2_ffiec_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_ffiec_aws.csv
+Completed 18.5 MiB/63.6 MiB (70.1 MiB/s) with 28 file(s) remainingCompleted 18.7 MiB/63.6 MiB (70.7 MiB/s) with 28 file(s) remainingupload: out-final-ec2/compliance/final-ec2_gdpr_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_gdpr_aws.csv
+Completed 18.7 MiB/63.6 MiB (70.7 MiB/s) with 27 file(s) remainingCompleted 18.8 MiB/63.6 MiB (70.8 MiB/s) with 27 file(s) remainingupload: out-final-ec2/out-final-ec2.log to s3://prowler-reports-338057626643/final/ec2/out-final-ec2.log
+Completed 18.8 MiB/63.6 MiB (70.8 MiB/s) with 26 file(s) remainingCompleted 21.2 MiB/63.6 MiB (76.9 MiB/s) with 26 file(s) remainingupload: out-final-ec2/compliance/final-ec2_dora_2022_2554.ocsf.json to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_dora_2022_2554.ocsf.json
+Completed 21.2 MiB/63.6 MiB (76.9 MiB/s) with 25 file(s) remainingCompleted 24.8 MiB/63.6 MiB (88.2 MiB/s) with 25 file(s) remainingupload: out-final-ec2/compliance/final-ec2_csa_ccm_4.0.ocsf.json to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_csa_ccm_4.0.ocsf.json
+Completed 24.8 MiB/63.6 MiB (88.2 MiB/s) with 24 file(s) remainingCompleted 25.1 MiB/63.6 MiB (86.6 MiB/s) with 24 file(s) remainingupload: out-final-ec2/compliance/final-ec2_prowler_threatscore_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_prowler_threatscore_aws.csv
+Completed 25.1 MiB/63.6 MiB (86.6 MiB/s) with 23 file(s) remainingCompleted 25.6 MiB/63.6 MiB (88.0 MiB/s) with 23 file(s) remainingupload: out-final-ec2/compliance/final-ec2_secnumcloud_3.2_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_secnumcloud_3.2_aws.csv
+Completed 25.6 MiB/63.6 MiB (88.0 MiB/s) with 22 file(s) remainingCompleted 26.1 MiB/63.6 MiB (89.0 MiB/s) with 22 file(s) remainingupload: out-final-ec2/compliance/final-ec2_soc2_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_soc2_aws.csv
+Completed 26.1 MiB/63.6 MiB (89.0 MiB/s) with 21 file(s) remainingCompleted 26.2 MiB/63.6 MiB (89.4 MiB/s) with 21 file(s) remainingupload: out-final-ec2/compliance/final-ec2_rbi_cyber_security_framework_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_rbi_cyber_security_framework_aws.csv
+Completed 26.2 MiB/63.6 MiB (89.4 MiB/s) with 20 file(s) remainingCompleted 27.4 MiB/63.6 MiB (89.2 MiB/s) with 20 file(s) remainingupload: out-final-ec2/final-ec2.html to s3://prowler-reports-338057626643/final/ec2/final-ec2.html
+Completed 27.4 MiB/63.6 MiB (89.2 MiB/s) with 19 file(s) remainingCompleted 28.8 MiB/63.6 MiB (93.6 MiB/s) with 19 file(s) remainingupload: out-final-ec2/compliance/final-ec2_pci_4.0_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_pci_4.0_aws.csv
+Completed 28.8 MiB/63.6 MiB (93.6 MiB/s) with 18 file(s) remainingCompleted 30.6 MiB/63.6 MiB (97.7 MiB/s) with 18 file(s) remainingupload: out-final-ec2/final-ec2.csv to s3://prowler-reports-338057626643/final/ec2/final-ec2.csv
+Completed 30.6 MiB/63.6 MiB (97.7 MiB/s) with 17 file(s) remainingCompleted 31.2 MiB/63.6 MiB (97.3 MiB/s) with 17 file(s) remainingupload: out-final-ec2/compliance/final-ec2_nist_csf_1.1_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_nist_csf_1.1_aws.csv
+Completed 31.2 MiB/63.6 MiB (97.3 MiB/s) with 16 file(s) remainingCompleted 32.7 MiB/63.6 MiB (100.7 MiB/s) with 16 file(s) remainingupload: out-final-ec2/compliance/final-ec2_pci_3.2.1_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_pci_3.2.1_aws.csv
+Completed 32.7 MiB/63.6 MiB (100.7 MiB/s) with 15 file(s) remainingCompleted 37.6 MiB/63.6 MiB (113.3 MiB/s) with 15 file(s) remainingupload: out-final-ec2/final-ec2.ocsf.json to s3://prowler-reports-338057626643/final/ec2/final-ec2.ocsf.json
+Completed 37.6 MiB/63.6 MiB (113.3 MiB/s) with 14 file(s) remainingCompleted 38.2 MiB/63.6 MiB (114.3 MiB/s) with 14 file(s) remainingupload: out-final-ec2/compliance/final-ec2_nist_csf_2.0_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_nist_csf_2.0_aws.csv
+Completed 38.2 MiB/63.6 MiB (114.3 MiB/s) with 13 file(s) remainingCompleted 38.6 MiB/63.6 MiB (112.8 MiB/s) with 13 file(s) remainingupload: out-final-ec2/compliance/final-ec2_nis2_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_nis2_aws.csv
+Completed 38.6 MiB/63.6 MiB (112.8 MiB/s) with 12 file(s) remainingCompleted 39.1 MiB/63.6 MiB (113.7 MiB/s) with 12 file(s) remainingupload: out-final-ec2/compliance/final-ec2_nist_800_53_revision_4_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_nist_800_53_revision_4_aws.csv
+Completed 39.1 MiB/63.6 MiB (113.7 MiB/s) with 11 file(s) remainingCompleted 40.2 MiB/63.6 MiB (113.7 MiB/s) with 11 file(s) remainingupload: out-final-ec2/compliance/final-ec2_nist_800_171_revision_2_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_nist_800_171_revision_2_aws.csv
+Completed 40.2 MiB/63.6 MiB (113.7 MiB/s) with 10 file(s) remainingCompleted 40.2 MiB/63.6 MiB (111.9 MiB/s) with 10 file(s) remainingupload: out-final-ec2/compliance/final-ec2_iso27001_2013_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_iso27001_2013_aws.csv
+Completed 40.2 MiB/63.6 MiB (111.9 MiB/s) with 9 file(s) remainingCompleted 43.5 MiB/63.6 MiB (120.7 MiB/s) with 9 file(s) remainingupload: out-final-ec2/compliance/final-ec2_nist_800_53_revision_5_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_nist_800_53_revision_5_aws.csv
+Completed 43.5 MiB/63.6 MiB (120.7 MiB/s) with 8 file(s) remainingCompleted 44.3 MiB/63.6 MiB (121.3 MiB/s) with 8 file(s) remainingupload: out-final-ec2/compliance/final-ec2_iso27001_2022_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_iso27001_2022_aws.csv
+Completed 44.3 MiB/63.6 MiB (121.3 MiB/s) with 7 file(s) remainingCompleted 47.0 MiB/63.6 MiB (127.4 MiB/s) with 7 file(s) remainingupload: out-final-ec2/compliance/final-ec2_mitre_attack_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_mitre_attack_aws.csv
+Completed 47.0 MiB/63.6 MiB (127.4 MiB/s) with 6 file(s) remainingCompleted 47.5 MiB/63.6 MiB (126.6 MiB/s) with 6 file(s) remainingupload: out-final-ec2/compliance/final-ec2_hipaa_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_hipaa_aws.csv
+Completed 47.5 MiB/63.6 MiB (126.6 MiB/s) with 5 file(s) remainingCompleted 47.6 MiB/63.6 MiB (126.7 MiB/s) with 5 file(s) remainingupload: out-final-ec2/compliance/final-ec2_gxp_eu_annex_11_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_gxp_eu_annex_11_aws.csv
+Completed 47.6 MiB/63.6 MiB (126.7 MiB/s) with 4 file(s) remainingCompleted 47.9 MiB/63.6 MiB (125.6 MiB/s) with 4 file(s) remainingupload: out-final-ec2/compliance/final-ec2_gxp_21_cfr_part_11_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_gxp_21_cfr_part_11_aws.csv
+Completed 47.9 MiB/63.6 MiB (125.6 MiB/s) with 3 file(s) remainingCompleted 51.5 MiB/63.6 MiB (129.9 MiB/s) with 3 file(s) remainingupload: out-final-ec2/compliance/final-ec2_kisa_isms_p_2023_korean_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_kisa_isms_p_2023_korean_aws.csv
+Completed 51.5 MiB/63.6 MiB (129.9 MiB/s) with 2 file(s) remainingCompleted 55.0 MiB/63.6 MiB (129.1 MiB/s) with 2 file(s) remainingupload: out-final-ec2/compliance/final-ec2_kisa_isms_p_2023_aws.csv to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_kisa_isms_p_2023_aws.csv
+Completed 55.0 MiB/63.6 MiB (129.1 MiB/s) with 1 file(s) remainingCompleted 63.6 MiB/63.6 MiB (121.4 MiB/s) with 1 file(s) remainingupload: out-final-ec2/compliance/final-ec2_cmmc_2.0.ocsf.json to s3://prowler-reports-338057626643/final/ec2/compliance/final-ec2_cmmc_2.0.ocsf.json
+Báo cáo HTML: s3://prowler-reports-338057626643/final/ec2/final-ec2.html
+Tóm tắt: python3 scripts/summarize.py /tmp/out-final-ec2/final-ec2.csv
+
+== reports/week4/duy-338057626643/final.csv: 458 kết quả
+Trạng thái: {'MANUAL': 30, 'PASS': 299, 'FAIL': 129}
+FAIL theo mức độ: {'critical': 0, 'high': 27, 'medium': 64, 'low': 38, 'informational': 0}
+FAIL theo dịch vụ (top 10): [('s3', 30), ('iam', 22), ('cloudwatch', 21), ('ec2', 17), ('awslambda', 15), ('cloudtrail', 7), ('vpc', 5), ('sagemaker', 3), ('cloudformation', 2), ('guardduty', 2)]
+Có 75 check khác nhau bị FAIL. Đã ghi findings-classify.csv.
+
+== Tuần 2 (baseline) -> Tuần 4 (final)
+
+Mức độ;Trước;Sau;Giảm
+critical;2;0;2
+high;35;27;8
+medium;65;64;1
+low;38;38;0
+informational;0;0;0
+Tổng;140;129;11
+
+Đã hết FAIL (20):
+  cloudtrail_bedrock_logging_enabled  arn:aws:cloudtrail:us-east-1:338057626643:trail
+  cloudtrail_multi_region_enabled  arn:aws:cloudtrail:us-east-1:338057626643:trail
+  cloudtrail_multi_region_enabled_logging_management_events  arn:aws:cloudtrail:us-east-1:338057626643:trail
+  ec2_ebs_default_encryption  arn:aws:ec2:us-east-1:338057626643:volume
+  ec2_ebs_volume_encryption  arn:aws:ec2:us-east-1:338057626643:volume/vol-015187eeb77526882
+  ec2_ebs_volume_encryption  arn:aws:ec2:us-east-1:338057626643:volume/vol-01b8eedc9f006d868
+  ec2_ebs_volume_protected_by_backup_plan  arn:aws:ec2:us-east-1:338057626643:volume/vol-015187eeb77526882
+  ec2_ebs_volume_protected_by_backup_plan  arn:aws:ec2:us-east-1:338057626643:volume/vol-01b8eedc9f006d868
+  ec2_ebs_volume_snapshots_exists  arn:aws:ec2:us-east-1:338057626643:volume/vol-015187eeb77526882
+  ec2_ebs_volume_snapshots_exists  arn:aws:ec2:us-east-1:338057626643:volume/vol-01b8eedc9f006d868
+  ec2_instance_imdsv2_enabled  arn:aws:ec2:us-east-1:338057626643:instance/i-03b741f2b286539ef
+  ec2_instance_port_rdp_exposed_to_internet  arn:aws:ec2:us-east-1:338057626643:instance/i-03b741f2b286539ef
+  ec2_instance_port_ssh_exposed_to_internet  arn:aws:ec2:us-east-1:338057626643:instance/i-03b741f2b286539ef
+  ec2_securitygroup_allow_ingress_from_internet_to_any_port  arn:aws:ec2:us-east-1:338057626643:security-group/sg-0172c8c2faeea3f31
+  ec2_securitygroup_allow_ingress_from_internet_to_tcp_port_22  arn:aws:ec2:us-east-1:338057626643:security-group/sg-0172c8c2faeea3f31
+  ec2_securitygroup_allow_ingress_from_internet_to_tcp_port_3389  arn:aws:ec2:us-east-1:338057626643:security-group/sg-0172c8c2faeea3f31
+  s3_bucket_lifecycle_enabled  arn:aws:s3:::prowler-reports-338057626643
+  s3_bucket_object_versioning  arn:aws:s3:::config-bucket-338057626643
+  s3_bucket_object_versioning  arn:aws:s3:::cspm-test-338057626643
+  s3_bucket_object_versioning  arn:aws:s3:::prowler-reports-338057626643
+
+FAIL mới xuất hiện (9), cần giải thích trong báo cáo:
+  cloudtrail_bucket_requires_mfa_delete  arn:aws:cloudtrail:us-east-1:338057626643:trail/cspm-trail
+  cloudtrail_cloudwatch_logging_enabled  arn:aws:cloudtrail:us-east-1:338057626643:trail/cspm-trail
+  cloudtrail_insights_exist  arn:aws:cloudtrail:us-east-1:338057626643:trail/cspm-trail
+  cloudtrail_kms_encryption_enabled  arn:aws:cloudtrail:us-east-1:338057626643:trail/cspm-trail
+  cloudtrail_logs_s3_bucket_access_logging_enabled  arn:aws:cloudtrail:us-east-1:338057626643:trail/cspm-trail
+  ec2_ebs_volume_protected_by_backup_plan  arn:aws:ec2:us-east-1:338057626643:volume/vol-00f6c98c5959efa48
+  ec2_ebs_volume_protected_by_backup_plan  arn:aws:ec2:us-east-1:338057626643:volume/vol-027d248d101e3374a
+  ec2_ebs_volume_snapshots_exists  arn:aws:ec2:us-east-1:338057626643:volume/vol-00f6c98c5959efa48
+  ec2_ebs_volume_snapshots_exists  arn:aws:ec2:us-east-1:338057626643:volume/vol-027d248d101e3374a
+
+== Tuần 3 (after-fix) -> Tuần 4 (final): có gì thay đổi sau tuần 3
+
+Mức độ;Trước;Sau;Giảm
+critical;0;0;0
+high;27;27;0
+medium;64;64;0
+low;38;38;0
+informational;0;0;0
+Tổng;129;129;0
+
+Đã hết FAIL (0):
+critical: 0
+high: 27
+medium: 64
+low: 38
+Xem: CloudWatch > Metrics > CSPM/Prowler
+Chụp: d_t4_quet_final.png (tổng quan) và d_t4_so_sanh.png (bảng trước/sau). Dashboard CloudWatch CSPM-Prowler: d_t4_dashboard.png

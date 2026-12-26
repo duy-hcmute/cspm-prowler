@@ -1,0 +1,11 @@
+================ MINH CHỨNG ================
+338057626643	arn:aws:sts::338057626643:assumed-role/LabRole/i-09df15ab3ff8ee2fa
+Region: us-east-1
+Giờ:    26/12/2026 08:03:04 (giờ VN)
+============================================
+Prowler CIS 5.0 (lần quét cuối): 42 yêu cầu: PASS 11, FAIL 29, MANUAL 2
+Yêu cầu FAIL: 1.7, 1.8, 1.16, 1.17, 1.20, 2.1.1, 2.1.2, 2.1.4, 3.4, 3.5, 3.7, 3.8, 3.9, 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 4.7, 4.8, 4.9, 4.10, 4.11, 4.12, 4.13, 4.14, 4.15, 5.2
+
+== Security Hub CSPM, CIS 5.0.0: control đang FAILED
+Số finding FAILED: 20; số control khác nhau: 17
+So với tuần 2/3: xem reports/week2 và reports/week3. Chụp: d_t4_cis5.png và console Security standards > CIS 5.0.0 (d_t4_cis5_console.png).

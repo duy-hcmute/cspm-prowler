@@ -1,0 +1,84 @@
+================ MINH CHỨNG ================
+338057626643	arn:aws:sts::338057626643:assumed-role/LabRole/i-09df15ab3ff8ee2fa
+Region: us-east-1
+Giờ:    26/12/2026 08:29:41 (giờ VN)
+============================================
+== Cost Explorer, theo dịch vụ, 01/12/2026 -> 2026-12-26
+| Dịch vụ | Chi phí (USD) |
+| --- | --- |
+| EC2 - Other | 0.00 |
+| Amazon Simple Storage Service | 0.00 |
+| Amazon Elastic Compute Cloud - Compute | 0.00 |
+| AWS CloudShell | 0.00 |
+| AWS CloudFormation | 0.00 |
+| AWS CloudTrail | 0.00 |
+| AWS Config | 0.00 |
+| AWS Glue | 0.00 |
+| AWS Key Management Service | 0.00 |
+| AWS Lambda | 0.00 |
+| AWS Secrets Manager | 0.00 |
+| AWS Security Hub | 0.00 |
+| AWS Service Catalog | 0.00 |
+| Amazon Simple Notification Service | 0.00 |
+| Amazon Simple Queue Service | 0.00 |
+| Amazon Virtual Private Cloud | 0.00 |
+| CloudWatch Events | 0.00 |
+| AmazonCloudWatch | -0.00 |
+| AWS Data Transfer | -0.00 |
+| Tổng | -0.00 |
+
+== Tài nguyên tốn phí còn chạy (để ước tính, đối chiếu khi dọn)
+-- EC2:
+----------------------------------------------------------------------------------------
+|                                   DescribeInstances                                  |
++----------------------+-----------------------+------------+----------+---------------+
+|  i-09df15ab3ff8ee2fa |  cspm-prowler-runner  |  t3.medium |  running |  CSPM-Prowler |
+|  i-03b741f2b286539ef |  cspm-target          |  t3.micro  |  running |  CSPM-Prowler |
++----------------------+-----------------------+------------+----------+---------------+
+-- EBS volume:
+------------------------------------------------------------------------------------------------------------------------------------------
+|                                                             DescribeVolumes                                                            |
++-----------------------+-----+------------+-------+----------------------+---------------------------------------------+----------------+
+|  vol-01b20d02e958f22e2|  20 |  in-use    |  True |  i-09df15ab3ff8ee2fa |  None                                       |  CSPM-Prowler  |
+|  vol-00f6c98c5959efa48|  8  |  in-use    |  True |  i-03b741f2b286539ef |  cspm-encrypted-from-vol-01b8eedc9f006d868  |  CSPM-Prowler  |
+|  vol-027d248d101e3374a|  1  |  available |  True |  None                |  cspm-encrypted-from-vol-015187eeb77526882  |  CSPM-Prowler  |
++-----------------------+-----+------------+-------+----------------------+---------------------------------------------+----------------+
+-- Snapshot của tài khoản:
+-- Security Group cspm-*:
+--------------------------------------------
+|          DescribeSecurityGroups          |
++-----------------------+------------------+
+|  sg-0172c8c2faeea3f31 |  cspm-bad-sg     |
+|  sg-08c71bf6a99f28e28 |  cspm-runner-sg  |
++-----------------------+------------------+
+-- VPC Flow Logs:
+-- CloudTrail:
+-----------------------------------------------------
+|                  DescribeTrails                   |
++-------------+-----------------------------+-------+
+|  cspm-trail |  cspm-archive-338057626643  |  True |
++-------------+-----------------------------+-------+
+-- Bucket S3:
+   config-bucket-338057626643
+   cspm-archive-338057626643
+   cspm-test-338057626643
+   prowler-reports-338057626643
+-- Stack: CREATE_COMPLETE
+-- Access Analyzer: 
+-- Tài nguyên có tag Project=CSPM-Prowler:
+   arn:aws:s3:::cspm-archive-338057626643
+   arn:aws:cloudtrail:us-east-1:338057626643:trail/cspm-trail
+   arn:aws:ec2:us-east-1:338057626643:volume/vol-027d248d101e3374a
+   arn:aws:cloudwatch:us-east-1:338057626643:alarm:cspm-high-findings
+   arn:aws:cloudwatch::338057626643:dashboard/CSPM-Prowler
+   arn:aws:ec2:us-east-1:338057626643:volume/vol-01b20d02e958f22e2
+   arn:aws:ec2:us-east-1:338057626643:security-group/sg-0172c8c2faeea3f31
+   arn:aws:cloudformation:us-east-1:338057626643:stack/cspm-foundation/69efcc40-f583-11f1-bebf-0e1069bbdfb7
+   arn:aws:ec2:us-east-1:338057626643:instance/i-03b741f2b286539ef
+   arn:aws:ec2:us-east-1:338057626643:security-group/sg-08c71bf6a99f28e28
+   arn:aws:ec2:us-east-1:338057626643:volume/vol-00f6c98c5959efa48
+   arn:aws:ec2:us-east-1:338057626643:instance/i-09df15ab3ff8ee2fa
+   arn:aws:s3:::cspm-test-338057626643
+   arn:aws:sns:us-east-1:338057626643:cspm-alerts
+   arn:aws:events:us-east-1:338057626643:rule/cspm-high-findings
+   arn:aws:s3:::prowler-reports-338057626643

@@ -1,0 +1,10 @@
+
+Mức độ;Trước;Sau;Giảm
+critical;0;0;0
+high;27;27;0
+medium;64;64;0
+low;38;38;0
+informational;0;0;0
+Tổng;129;129;0
+
+Đã hết FAIL (0):

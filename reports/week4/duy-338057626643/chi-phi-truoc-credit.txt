@@ -1,0 +1,7 @@
+AmazonCloudWatch: 1.24 USD
+EC2 - Other: 1.03 USD
+AWS Config: 1.01 USD
+Amazon Elastic Compute Cloud - Compute: 0.84 USD
+Amazon Virtual Private Cloud: 0.19 USD
+Amazon Simple Storage Service: 0.04 USD
+TONG: 4.35 USD
