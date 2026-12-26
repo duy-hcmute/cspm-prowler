@@ -4,7 +4,8 @@
   python3 compare.py <prowler.csv> reports/sh-findings.json
 
 Prowler ghi trong cột COMPLIANCE mỗi check thuộc control FSBP nào (ví dụ EC2.19).
-Security Hub ghi control trong Compliance.SecurityControlId. Script ghép hai bên theo control
+Security Hub ghi control trong Compliance.SecurityControlId, chỉ lấy finding thuộc chuẩn FSBP
+(Compliance.AssociatedStandards) để hai bên cùng phạm vi, bỏ finding chỉ thuộc CIS. Script ghép hai bên theo control
 và in: control cả hai cùng FAIL, chỉ Prowler FAIL, chỉ Security Hub FAIL, và số check
 Prowler FAIL không thuộc FSBP (phần Prowler phủ thêm). Ghi reports/compare.csv.
 """
@@ -28,11 +29,15 @@ with open(prow_csv, newline="", encoding="utf-8") as f:
         if not ctrls:
             no_map.add(r["CHECK_ID"])
 
+FSBP = "standards/aws-foundational-security-best-practices/"
 sh = defaultdict(int)        # control -> số tài nguyên FAILED
-for x in json.load(open(sh_json))["Findings"]:
-    c = x.get("Compliance", {}).get("SecurityControlId")
-    if c:
+findings = json.load(open(sh_json, encoding="utf-8"))["Findings"]
+for x in findings:
+    comp = x.get("Compliance", {})
+    c = comp.get("SecurityControlId")
+    if c and any(s["StandardsId"].startswith(FSBP) for s in comp.get("AssociatedStandards", [])):
         sh[c] += 1
+print(f"Finding Security Hub FAILED: {len(findings)} (mọi chuẩn), {sum(sh.values())} thuộc FSBP ({len(sh)} control)")
 
 both = sorted(set(prow) & set(sh)); p_only = sorted(set(prow) - set(sh)); s_only = sorted(set(sh) - set(prow))
 print(f"Control FSBP cả hai cùng FAIL: {len(both)}")
