@@ -1,0 +1,104 @@
+================ MINH CHỨNG ================
+338057626643	arn:aws:sts::338057626643:assumed-role/voclabs/user5695668=24110181@student.hcmute.edu.vn
+Region: us-east-1
+Giờ:    27/12/2026 22:56:23 (giờ VN)
+============================================
+GIỮ: bucket prowler-reports-338057626643 (đến sau phản biện 04/01/2027), cấu hình cấp tài khoản (mã hóa EBS mặc định, IMDSv2 mặc định, chặn public S3).
+
+== 1) EC2 thử và runner
+-----------------------------------------------------------
+|                    DescribeInstances                    |
++----------------------+-----------------------+----------+
+|  i-09df15ab3ff8ee2fa |  cspm-prowler-runner  |  running |
+|  i-03b741f2b286539ef |  cspm-target          |  running |
++----------------------+-----------------------+----------+
+Terminate i-09df15ab3ff8ee2fa	i-03b741f2b286539ef? Gõ yes để làm, Enter để bỏ qua: i-03b741f2b286539ef	shutting-down
+i-09df15ab3ff8ee2fa	shutting-down
+  [OK]     Đã terminate
+
+== 2) EBS volume còn lại của dự án (gồm volume mã hóa tạo ở tuần 3, ổ gốc thay thế không tự xóa)
+-------------------------------------------------------------------------------------
+|                                  DescribeVolumes                                  |
++------------------------+----+-------+---------------------------------------------+
+|  vol-09fbf06f1525f75d7 |  1 |  True |  cspm-lich-thu                              |
+|  vol-00f6c98c5959efa48 |  8 |  True |  cspm-encrypted-from-vol-01b8eedc9f006d868  |
+|  vol-027d248d101e3374a |  1 |  True |  cspm-encrypted-from-vol-015187eeb77526882  |
++------------------------+----+-------+---------------------------------------------+
+Xóa các volume trên? Gõ yes để làm, Enter để bỏ qua:    bỏ qua / không có
+
+== 3) Security Group cspm-* (cspm-bad-sg, cspm-runner-sg)
+Xóa SG sg-0172c8c2faeea3f31	sg-08c71bf6a99f28e28? Gõ yes để làm, Enter để bỏ qua: {
+    "Return": true,
+    "GroupId": "sg-0172c8c2faeea3f31"
+}
+   đã xóa sg-0172c8c2faeea3f31
+{
+    "Return": true,
+    "GroupId": "sg-08c71bf6a99f28e28"
+}
+   đã xóa sg-08c71bf6a99f28e28
+
+== 4) VPC Flow Logs (lỗi 9, ghi vào bucket báo cáo)
+   bỏ qua / không có
+
+== 5) CloudTrail cspm-trail (lỗi 13; 5 FAIL mới tuần 3 thuộc trail này)
+Xóa trail cspm-trail? Gõ yes để làm, Enter để bỏ qua:    bỏ qua / không có
+
+== 6) Bucket thử cspm-test-338057626643
+{
+    "BucketArn": "arn:aws:s3:::cspm-test-338057626643",
+    "BucketRegion": "us-east-1",
+    "AccessPointAlias": false
+}
+Xóa bucket cspm-test-338057626643 (cả mọi phiên bản)? Gõ yes để làm, Enter để bỏ qua:    đã xóa bucket cspm-test-338057626643
+
+== 7) Tắt S3 access logging của các bucket còn giữ (đang ghi về cspm-archive-338057626643, sắp xóa)
+
+== 8) Stack cspm-foundation (bucket cspm-archive-338057626643, SNS cspm-alerts, rule + alarm cspm-high-findings, dashboard CSPM-Prowler)
+   Chỉ xóa SAU KHI đã chụp dashboard và kiểm thử cảnh báo.
+Xóa stack cspm-foundation? Gõ yes để làm, Enter để bỏ qua: {
+    "BucketArn": "arn:aws:s3:::cspm-archive-338057626643",
+    "BucketRegion": "us-east-1",
+    "AccessPointAlias": false
+}
+   cspm-archive-338057626643: đã xóa 1000 phiên bản
+   cspm-archive-338057626643: đã xóa 1000 phiên bản
+   cspm-archive-338057626643: đã xóa 1000 phiên bản
+   cspm-archive-338057626643: đã xóa 1000 phiên bản
+   cspm-archive-338057626643: đã xóa 1000 phiên bản
+   cspm-archive-338057626643: đã xóa 1000 phiên bản
+   cspm-archive-338057626643: đã xóa 1000 phiên bản
+   cspm-archive-338057626643: đã xóa 1000 phiên bản
+   cspm-archive-338057626643: đã xóa 1000 phiên bản
+   cspm-archive-338057626643: đã xóa 1000 phiên bản
+   cspm-archive-338057626643: đã xóa 1000 phiên bản
+   cspm-archive-338057626643: đã xóa 1000 phiên bản
+   cspm-archive-338057626643: đã xóa 1000 phiên bản
+   cspm-archive-338057626643: đã xóa 1000 phiên bản
+   cspm-archive-338057626643: đã xóa 1000 phiên bản
+   cspm-archive-338057626643: đã xóa 1000 phiên bản
+   cspm-archive-338057626643: đã xóa 1000 phiên bản
+   cspm-archive-338057626643: đã xóa 324 phiên bản
+   đã xóa bucket cspm-archive-338057626643
+  [OK]     Đã xóa stack cspm-foundation
+
+== 9) IAM Access Analyzer cspm-analyzer (nếu có)
+   không có
+
+== Còn lại có tag Project=CSPM-Prowler (chỉ nên còn bucket prowler-reports-338057626643; Tag Editor có thể trễ vài phút)
+arn:aws:cloudtrail:us-east-1:338057626643:trail/cspm-trail
+arn:aws:ec2:us-east-1:338057626643:volume/vol-027d248d101e3374a
+arn:aws:ec2:us-east-1:338057626643:volume/vol-01b20d02e958f22e2
+arn:aws:ec2:us-east-1:338057626643:instance/i-03b741f2b286539ef
+arn:aws:ec2:us-east-1:338057626643:volume/vol-00f6c98c5959efa48
+arn:aws:ec2:us-east-1:338057626643:instance/i-09df15ab3ff8ee2fa
+arn:aws:s3:::prowler-reports-338057626643
+arn:aws:ec2:us-east-1:338057626643:volume/vol-09fbf06f1525f75d7
+Metric CloudWatch CSPM/Prowler không xóa được bằng lệnh, tự hết hạn và không tính phí lưu trữ.
+Tiếp theo: bash scripts/tuan4.sh ds sau (chụp d_t4_don_sau.png) + Tag Editor lọc Project=CSPM-Prowler (d_t4_tag_editor.png).
+Tắt Security Hub/Config là bước riêng: bash scripts/tuan4.sh tat
+== Xoa bo sung 27/12/2026 23:08:22 gio VN
+da xoa vol-09fbf06f1525f75d7
+da xoa vol-00f6c98c5959efa48
+da xoa vol-027d248d101e3374a
+da xoa cspm-trail

@@ -1,0 +1,61 @@
+================ MINH CHỨNG ================
+338057626643	arn:aws:sts::338057626643:assumed-role/voclabs/user5695668=24110181@student.hcmute.edu.vn
+Region: us-east-1
+Giờ:    26/12/2026 10:39:58 (giờ VN)
+============================================
+-- EC2:
+----------------------------------------------------------------------------------------
+|                                   DescribeInstances                                  |
++----------------------+-----------------------+------------+----------+---------------+
+|  i-09df15ab3ff8ee2fa |  cspm-prowler-runner  |  t3.medium |  running |  CSPM-Prowler |
+|  i-03b741f2b286539ef |  cspm-target          |  t3.micro  |  running |  CSPM-Prowler |
++----------------------+-----------------------+------------+----------+---------------+
+-- EBS volume:
+------------------------------------------------------------------------------------------------------------------------------------------
+|                                                             DescribeVolumes                                                            |
++-----------------------+-----+------------+-------+----------------------+---------------------------------------------+----------------+
+|  vol-09fbf06f1525f75d7|  1  |  available |  True |  None                |  cspm-lich-thu                              |  CSPM-Prowler  |
+|  vol-01b20d02e958f22e2|  20 |  in-use    |  True |  i-09df15ab3ff8ee2fa |  None                                       |  CSPM-Prowler  |
+|  vol-00f6c98c5959efa48|  8  |  in-use    |  True |  i-03b741f2b286539ef |  cspm-encrypted-from-vol-01b8eedc9f006d868  |  CSPM-Prowler  |
+|  vol-027d248d101e3374a|  1  |  available |  True |  None                |  cspm-encrypted-from-vol-015187eeb77526882  |  CSPM-Prowler  |
++-----------------------+-----+------------+-------+----------------------+---------------------------------------------+----------------+
+-- Snapshot của tài khoản:
+-- Security Group cspm-*:
+--------------------------------------------
+|          DescribeSecurityGroups          |
++-----------------------+------------------+
+|  sg-0172c8c2faeea3f31 |  cspm-bad-sg     |
+|  sg-08c71bf6a99f28e28 |  cspm-runner-sg  |
++-----------------------+------------------+
+-- VPC Flow Logs:
+-- CloudTrail:
+-----------------------------------------------------
+|                  DescribeTrails                   |
++-------------+-----------------------------+-------+
+|  cspm-trail |  cspm-archive-338057626643  |  True |
++-------------+-----------------------------+-------+
+-- Bucket S3:
+   config-bucket-338057626643
+   cspm-archive-338057626643
+   cspm-test-338057626643
+   prowler-reports-338057626643
+-- Stack: CREATE_COMPLETE
+-- Access Analyzer: 
+-- Tài nguyên có tag Project=CSPM-Prowler:
+   arn:aws:s3:::cspm-archive-338057626643
+   arn:aws:cloudtrail:us-east-1:338057626643:trail/cspm-trail
+   arn:aws:ec2:us-east-1:338057626643:volume/vol-027d248d101e3374a
+   arn:aws:cloudwatch:us-east-1:338057626643:alarm:cspm-high-findings
+   arn:aws:cloudwatch::338057626643:dashboard/CSPM-Prowler
+   arn:aws:ec2:us-east-1:338057626643:volume/vol-01b20d02e958f22e2
+   arn:aws:ec2:us-east-1:338057626643:security-group/sg-0172c8c2faeea3f31
+   arn:aws:cloudformation:us-east-1:338057626643:stack/cspm-foundation/69efcc40-f583-11f1-bebf-0e1069bbdfb7
+   arn:aws:ec2:us-east-1:338057626643:instance/i-03b741f2b286539ef
+   arn:aws:ec2:us-east-1:338057626643:security-group/sg-08c71bf6a99f28e28
+   arn:aws:ec2:us-east-1:338057626643:volume/vol-00f6c98c5959efa48
+   arn:aws:ec2:us-east-1:338057626643:instance/i-09df15ab3ff8ee2fa
+   arn:aws:s3:::cspm-test-338057626643
+   arn:aws:sns:us-east-1:338057626643:cspm-alerts
+   arn:aws:events:us-east-1:338057626643:rule/cspm-high-findings
+   arn:aws:s3:::prowler-reports-338057626643
+   arn:aws:ec2:us-east-1:338057626643:volume/vol-09fbf06f1525f75d7

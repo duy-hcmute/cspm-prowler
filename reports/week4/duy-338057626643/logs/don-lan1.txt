@@ -1,0 +1,70 @@
+================ MINH CHỨNG ================
+338057626643	arn:aws:sts::338057626643:assumed-role/voclabs/user5695668=24110181@student.hcmute.edu.vn
+Region: us-east-1
+Giờ:    26/12/2026 11:53:43 (giờ VN)
+============================================
+GIỮ: bucket prowler-reports-338057626643 (đến sau phản biện 04/01/2027), cấu hình cấp tài khoản (mã hóa EBS mặc định, IMDSv2 mặc định, chặn public S3).
+
+== 1) EC2 thử và runner
+
+aws: [ERROR]: An error occurred (UnauthorizedOperation) when calling the DescribeInstances operation: You are not authorized to perform this operation. User: arn:aws:sts::338057626643:assumed-role/voclabs/user5695668=24110181@student.hcmute.edu.vn is not authorized to perform: ec2:DescribeInstances with an explicit deny in an identity-based policy: arn:aws:iam::338057626643:policy/voc-cancel-cred. Go to https://us-east-1.console.aws.amazon.com/iam/home?region=us-east-1#/authorization-details/emqdu39uxmvzk2snpebv0wv2o for complete details, or call the GetRequestAuthorizationDetails API with the following authorization id: emqdu39uxmvzk2snpebv0wv2o
+   bỏ qua / không có
+
+== 2) EBS volume còn lại của dự án (gồm volume mã hóa tạo ở tuần 3, ổ gốc thay thế không tự xóa)
+
+aws: [ERROR]: An error occurred (UnauthorizedOperation) when calling the DescribeVolumes operation: You are not authorized to perform this operation. User: arn:aws:sts::338057626643:assumed-role/voclabs/user5695668=24110181@student.hcmute.edu.vn is not authorized to perform: ec2:DescribeVolumes with an explicit deny in an identity-based policy: arn:aws:iam::338057626643:policy/voc-cancel-cred. Go to https://us-east-1.console.aws.amazon.com/iam/home?region=us-east-1#/authorization-details/4r5izzs6iynfat3hpkrv5ysqu for complete details, or call the GetRequestAuthorizationDetails API with the following authorization id: 4r5izzs6iynfat3hpkrv5ysqu
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+    for v in json.load(sys.stdin)["Volumes"]:
+             ~~~~~~~~~^^^^^^^^^^^
+  File "/usr/lib64/python3.13/json/__init__.py", line 298, in load
+    return loads(fp.read(),
+        cls=cls, object_hook=object_hook,
+        parse_float=parse_float, parse_int=parse_int,
+        parse_constant=parse_constant, object_pairs_hook=object_pairs_hook, **kw)
+  File "/usr/lib64/python3.13/json/__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/lib64/python3.13/json/decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.13/json/decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+   bỏ qua / không có
+
+aws: [ERROR]: An error occurred (UnauthorizedOperation) when calling the DescribeSnapshots operation: You are not authorized to perform this operation. User: arn:aws:sts::338057626643:assumed-role/voclabs/user5695668=24110181@student.hcmute.edu.vn is not authorized to perform: ec2:DescribeSnapshots with an explicit deny in an identity-based policy: arn:aws:iam::338057626643:policy/voc-cancel-cred. Go to https://us-east-1.console.aws.amazon.com/iam/home?region=us-east-1#/authorization-details/1bs9g12piuh24nml9pi231854 for complete details, or call the GetRequestAuthorizationDetails API with the following authorization id: 1bs9g12piuh24nml9pi231854
+
+== 3) Security Group cspm-* (cspm-bad-sg, cspm-runner-sg)
+
+aws: [ERROR]: An error occurred (UnauthorizedOperation) when calling the DescribeSecurityGroups operation: You are not authorized to perform this operation. User: arn:aws:sts::338057626643:assumed-role/voclabs/user5695668=24110181@student.hcmute.edu.vn is not authorized to perform: ec2:DescribeSecurityGroups with an explicit deny in an identity-based policy: arn:aws:iam::338057626643:policy/voc-cancel-cred. Go to https://us-east-1.console.aws.amazon.com/iam/home?region=us-east-1#/authorization-details/76ik6qtkk1dxeqxak9ytckxs0 for complete details, or call the GetRequestAuthorizationDetails API with the following authorization id: 76ik6qtkk1dxeqxak9ytckxs0
+   bỏ qua / không có
+
+== 4) VPC Flow Logs (lỗi 9, ghi vào bucket báo cáo)
+
+aws: [ERROR]: An error occurred (UnauthorizedOperation) when calling the DescribeFlowLogs operation: You are not authorized to perform this operation. User: arn:aws:sts::338057626643:assumed-role/voclabs/user5695668=24110181@student.hcmute.edu.vn is not authorized to perform: ec2:DescribeFlowLogs with an explicit deny in an identity-based policy: arn:aws:iam::338057626643:policy/voc-cancel-cred. Go to https://us-east-1.console.aws.amazon.com/iam/home?region=us-east-1#/authorization-details/826ne2jf1egty6p1439nzr833 for complete details, or call the GetRequestAuthorizationDetails API with the following authorization id: 826ne2jf1egty6p1439nzr833
+   bỏ qua / không có
+
+== 5) CloudTrail cspm-trail (lỗi 13; 5 FAIL mới tuần 3 thuộc trail này)
+   bỏ qua / không có
+
+== 6) Bucket thử cspm-test-338057626643
+   bỏ qua / không có
+
+== 7) Tắt S3 access logging của các bucket còn giữ (đang ghi về cspm-archive-338057626643, sắp xóa)
+
+aws: [ERROR]: An error occurred (AccessDenied) when calling the ListBuckets operation: User: arn:aws:sts::338057626643:assumed-role/voclabs/user5695668=24110181@student.hcmute.edu.vn is not authorized to perform: s3:ListAllMyBuckets with an explicit deny in an identity-based policy: arn:aws:iam::338057626643:policy/voc-cancel-cred
+
+== 8) Stack cspm-foundation (bucket cspm-archive-338057626643, SNS cspm-alerts, rule + alarm cspm-high-findings, dashboard CSPM-Prowler)
+   Chỉ xóa SAU KHI đã chụp dashboard và kiểm thử cảnh báo.
+   bỏ qua / không có
+
+== 9) IAM Access Analyzer cspm-analyzer (nếu có)
+   không có
+
+== Còn lại có tag Project=CSPM-Prowler (chỉ nên còn bucket prowler-reports-338057626643; Tag Editor có thể trễ vài phút)
+
+aws: [ERROR]: An error occurred (AccessDeniedException) when calling the GetResources operation: User: arn:aws:sts::338057626643:assumed-role/voclabs/user5695668=24110181@student.hcmute.edu.vn is not authorized to perform: tag:GetResources with an explicit deny in an identity-based policy: arn:aws:iam::338057626643:policy/voc-cancel-cred
+Metric CloudWatch CSPM/Prowler không xóa được bằng lệnh, tự hết hạn và không tính phí lưu trữ.
+Tiếp theo: bash scripts/tuan4.sh ds sau (chụp d_t4_don_sau.png) + Tag Editor lọc Project=CSPM-Prowler (d_t4_tag_editor.png).
+Tắt Security Hub/Config là bước riêng: bash scripts/tuan4.sh tat

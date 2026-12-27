@@ -1,0 +1,24 @@
+================ MINH CHỨNG ================
+338057626643	arn:aws:sts::338057626643:assumed-role/voclabs/user5695668=24110181@student.hcmute.edu.vn
+Region: us-east-1
+Giờ:    27/12/2026 23:09:02 (giờ VN)
+============================================
+-- EC2:
+-- EBS volume:
+-- Snapshot của tài khoản:
+-- Security Group cspm-*:
+-- VPC Flow Logs:
+-- CloudTrail:
+-- Bucket S3:
+   config-bucket-338057626643
+   prowler-reports-338057626643
+-- Stack: không có
+-- Access Analyzer: 
+-- Tài nguyên có tag Project=CSPM-Prowler:
+   arn:aws:ec2:us-east-1:338057626643:volume/vol-027d248d101e3374a
+   arn:aws:ec2:us-east-1:338057626643:volume/vol-01b20d02e958f22e2
+   arn:aws:ec2:us-east-1:338057626643:instance/i-03b741f2b286539ef
+   arn:aws:ec2:us-east-1:338057626643:volume/vol-00f6c98c5959efa48
+   arn:aws:ec2:us-east-1:338057626643:instance/i-09df15ab3ff8ee2fa
+   arn:aws:s3:::prowler-reports-338057626643
+   arn:aws:ec2:us-east-1:338057626643:volume/vol-09fbf06f1525f75d7
