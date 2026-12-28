@@ -24,7 +24,5 @@ AWS Academy Learner Lab · 967702631932 · us-east-1 · Tháng 12/2026
 | 14 | 28/12 | Hoàn thiện nội dung báo cáo, góp ý Phase 2 và bàn giao nhóm | 60 | Báo cáo và đề xuất giai đoạn tiếp theo |
 | | | **Tổng** | **490** | **8 giờ 10 phút** |
 
-Thời lượng do Bùi Sĩ Khang ghi nhận. Mỗi dòng có nhiều ngày chỉ tính thời gian một lần. Các mục 10, 13 và 14 dùng ngày ghi nhật ký 28/12/2026 khi chưa có minh chứng ngày riêng.
-
 [a]: https://github.com/duy-hcmute/cspm-prowler/blob/main/evidence/week4/khang-967702631932/minh-chung.md
 [b]: https://github.com/duy-hcmute/cspm-prowler/blob/main/evidence/week4/khang-967702631932/diem-26-12.md
