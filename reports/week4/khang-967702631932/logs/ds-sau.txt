@@ -1,0 +1,23 @@
+================ MINH CHỨNG ================
+967702631932	arn:aws:sts::967702631932:assumed-role/voclabs/user5779357=24110238@student.hcmute.edu.vn
+Region: us-east-1
+Giờ:    28/12/2026 17:31:42 (giờ VN)
+============================================
+-- EC2:
+-- EBS volume:
+-- Snapshot của tài khoản:
+-- Security Group cspm-*:
+-- VPC Flow Logs:
+-- CloudTrail:
+-- Bucket S3:
+   config-bucket-967702631932
+   prowler-reports-967702631932
+-- Stack: không có
+-- Access Analyzer: 
+-- Tài nguyên có tag Project=CSPM-Prowler:
+   arn:aws:ec2:us-east-1:967702631932:volume/vol-0becb4e5230d3d24c
+   arn:aws:s3:::prowler-reports-967702631932
+   arn:aws:ec2:us-east-1:967702631932:volume/vol-0f6493031b720402f
+   arn:aws:s3:::config-bucket-967702631932
+   arn:aws:ec2:us-east-1:967702631932:vpc-flow-log/fl-0eef744814739d09d
+   arn:aws:ec2:us-east-1:967702631932:instance/i-0205677225c389895
