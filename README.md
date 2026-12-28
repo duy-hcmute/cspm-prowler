@@ -35,6 +35,15 @@ Mỗi thành viên tự commit bằng tài khoản của mình (Lê Quang Duy: d
 - Findings Prowler đã đưa vào Security Hub CSPM (`--security-hub --send-sh-only-fails`), có insight và dashboard CloudWatch `CSPM-Prowler`; video demo lỗi 14, 6.
 - Chi tiết: [reports/week3/chi-tiet-tuan-3.md](reports/week3/chi-tiet-tuan-3.md), ảnh: [evidence/week3/README.md](evidence/week3/README.md), nhật ký giờ làm: [docs/worklogs/week-03/worklog.md](docs/worklogs/week-03/worklog.md).
 
+## Kết quả tuần 4 (25/12/2026–01/01/2027)
+
+- Tài khoản chính (Duy): quét cuối ngày 26/12 → **458 kết quả, 129 FAIL**, không có FAIL mới so với tuần 3; Security Hub CSPM **83%**, CIS 5.0.0 45%. Đối chiếu theo FSBP: 13 control cả hai cùng FAIL, 9 chỉ Prowler, 20 chỉ Security Hub.
+- Tài khoản phụ (Khang): quét cuối ngày 25/12 → **393 kết quả, 123 FAIL**; Security Hub CSPM **83%** (tuần 3: 82%). Đối chiếu theo FSBP: 11, 11, 22.
+- Thử nghiệm Phase 2 ngày 26/12: timer tự quét trên runner, gửi email khi có FAIL mới, quét bù khi máy bật lại ([docs/phase-2.md](docs/phase-2.md)).
+- Tài khoản chính đã dọn ngày 27/12, giữ bucket báo cáo đến sau hội đồng. Chi phí 5,25 USD (01–27/12, chưa trừ credit).
+- Tài khoản phụ đã dọn và tắt dịch vụ ngày 28/12, còn bucket báo cáo và bucket của AWS Config. Chi phí 3,08 USD (01–28/12, tạm tính, chưa trừ credit). Video demo và tổng hợp: [reports/week4/khang-967702631932/README.md](reports/week4/khang-967702631932/README.md).
+- Báo cáo cuối: [reports/week4/bao-cao-cuoi.md](reports/week4/bao-cao-cuoi.md), nhật ký giờ làm: [docs/worklogs/week-04/worklog.md](docs/worklogs/week-04/worklog.md).
+
 ## Cấu trúc thư mục
 
 ```
@@ -55,17 +64,20 @@ cspm-prowler/
 │   ├── remediate.sh              # Sửa lỗi theo số, in trạng thái trước/sau (tuần 3)
 │   ├── tuan2.sh                  # Chạy các việc tuần 2 theo mạch
 │   ├── tuan3.sh                  # Chạy các bước tuần 3: quét trước/sau, sửa, Security Hub, quét lại
-│   └── cleanup.sh                # Dọn tài nguyên thử (tuần 4)
+│   ├── tuan4.sh                  # Các bước tuần 4: quét cuối, điểm, so sánh, kiểm thử, chi phí, dọn
+│   ├── lich-quet.sh              # Thử nghiệm Phase 2: quét theo lịch, email khi có FAIL mới
+│   └── cleanup.sh                # Bản dọn tài nguyên đầu tiên, tuần 4 dùng tuan4.sh don
 ├── iac/cspm-foundation.yaml      # CloudFormation: bucket lưu trữ, SNS, EventBridge, CloudWatch
 ├── docs/
 │   ├── architecture/             # Sơ đồ kiến trúc (draw.io, PNG)
+│   ├── phase-2.md                # Đề xuất Phase 2 và kết quả thử nghiệm
 │   ├── research.md               # Tìm hiểu Security Hub CSPM, Config, CloudWatch, EventBridge, SNS
 │   ├── guidelines/               # Quy ước đặt tên và gắn tag
-│   ├── plans/week-01..week-03/   # Kế hoạch và phân công từng tuần
-│   ├── worklogs/week-01..week-03/ # Nhật ký giờ làm từng tuần
+│   ├── plans/week-01..week-04/   # Kế hoạch và phân công từng tuần
+│   ├── worklogs/week-01..week-04/ # Nhật ký giờ làm từng tuần
 │   └── test-resources.md         # Danh sách tài nguyên lỗi có chủ đích
-├── evidence/week1/..week3/       # Ảnh minh chứng từng tuần, tách theo tài khoản
-├── reports/week1/..week3/        # Kết quả quét, đối chiếu, bảng phân loại lỗi
+├── evidence/week1/..week4/       # Ảnh minh chứng từng tuần, tách theo tài khoản
+├── reports/week1/..week4/        # Kết quả quét, đối chiếu, bảng phân loại lỗi
 └── AI-USAGE.md                   # Khai báo sử dụng AI
 ```
 
@@ -78,7 +90,7 @@ bash scripts/smoke-test.sh                  # quét thử riêng S3, gom AccessD
 bash scripts/create-test-resources.sh       # SG mở 22/3389, EC2 cho IMDSv1, EBS không mã hóa, S3 không versioning
 bash scripts/run-scan.sh baseline           # prowler aws -f us-east-1 -M csv html json-ocsf, đẩy lên S3
 python3 scripts/summarize.py /tmp/out-baseline-cloudshell/baseline-cloudshell.csv
-# tuần 3–4: remediate.sh <số lỗi> → run-scan.sh after-fix → compare.py → cleanup.sh
+# tuần 3–4: remediate.sh <số lỗi> → run-scan.sh after-fix → compare.py → tuan4.sh don
 ```
 
 Triển khai hạ tầng cảnh báo:
