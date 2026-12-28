@@ -8,8 +8,9 @@
 | 2 | ChatGPT (OpenAI), bản miễn phí | Hỏi đáp, giải thích khái niệm chung | Tự đối chiếu với tài liệu gốc của AWS và Prowler |
 | 3 | Claude (Anthropic), bản chat miễn phí | Lập lộ trình tuần 3; viết bản đầu `scripts/tuan3.sh` và sửa `scripts/remediate.sh` (thêm mục 17, tự tìm tài nguyên); gợi ý cách đưa findings Prowler vào Security Hub CSPM và dashboard CloudWatch; soạn khung báo cáo, worklog và nội dung dán website | Tự chạy remediate.sh, tuan3.sh, quét lại và gửi Security Hub trên tài khoản Learner Lab của mình; tự chụp ảnh FAIL trước/PASS sau và điểm console; tự quay video demo (Khang); đối chiếu số liệu, sửa script khi lỗi (grep lab, period dashboard); tự commit bằng tài khoản riêng |
 | 3 | ChatGPT (OpenAI), bản miễn phí | Hỏi đáp, giải thích khái niệm chung (Security Hub CSPM, cách tính điểm, IMDSv2, S3 Block Public Access) | Tự đối chiếu với tài liệu gốc của AWS và Prowler |
+| 4 | Claude (Anthropic), bản chat miễn phí | Lập kế hoạch tuần 4 và checklist yêu cầu; viết bản đầu `scripts/tuan4.sh`; kiểm tra và viết bản sửa `scripts/compare.py`, `scripts/tuan4.sh` theo hai lỗi Khang phát hiện; viết `scripts/lich-quet.sh` (quét theo lịch, thử nghiệm Phase 2); soạn `docs/phase-2.md`, bản đầu `chap-nhan-rui-ro.md`, worklog và báo cáo cuối; đọc repo công khai để đối chiếu số liệu; đổi tên, đóng gói ảnh; hướng dẫn Duy từng bước quét, so sánh, tính chi phí, dọn tài nguyên và đọc kết quả | Duy tự chạy mọi lệnh trên AWS Learner Lab thật, tự chụp ảnh, tự xác nhận từng bước dọn, tự đưa file lên GitHub bằng tài khoản của mình; tự ghi giờ làm |
+| 4 | ChatGPT (OpenAI), bản miễn phí | Hỏi đáp, giải thích khái niệm chung | Tự đối chiếu với tài liệu gốc của AWS và Prowler |
 
-
-Nhóm chỉ dùng hai công cụ AI dạng chat miễn phí là Claude và ChatGPT (không dùng gói trả phí, không dùng trợ lý tích hợp trong IDE). Các script và template do AI soạn bản đầu đều được nhóm chạy thử trên Learner Lab và sửa lại khi lỗi.
+Từ tuần 1 đến tuần 3, nhóm chỉ dùng hai công cụ AI dạng chat miễn phí là Claude và ChatGPT (không dùng gói trả phí, không dùng trợ lý tích hợp trong IDE). Các script và template do AI soạn bản đầu đều được nhóm chạy thử trên Learner Lab và sửa lại khi lỗi.
 
 Cam kết: mọi tài nguyên đều được triển khai thật trên AWS Learner Lab; cả hai thành viên giải thích được từng dòng cấu hình và code.
