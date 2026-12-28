@@ -1,6 +1,6 @@
 # Báo cáo tuần 4 · Bùi Sĩ Khang (24110238)
 
-[**Xem video demo 10 cảnh trên Google Drive**](https://drive.google.com/file/d/1kmDsQQtpl08rKsb8Oasit8UGae2_dzkA/view?usp=sharing)
+[**Xem video demo 10 cảnh trên Google Drive**](https://drive.google.com/file/d/1kB3VV0Jid2XH3Xxlbl16J8rjiJjcjCEd/view?usp=sharing)
 
 Tài khoản AWS Academy Learner Lab `967702631932` · `us-east-1`
 
