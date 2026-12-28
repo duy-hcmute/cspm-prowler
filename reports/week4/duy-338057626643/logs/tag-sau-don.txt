@@ -1,0 +1,4 @@
+== Tai nguyen con tag Project=CSPM-Prowler, us-east-1
+Tai khoan 338057626643, luc 28/12/2026 10:37 gio VN
+arn:aws:s3:::prowler-reports-338057626643
+== Het danh sach

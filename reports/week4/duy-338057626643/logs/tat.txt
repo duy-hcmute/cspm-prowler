@@ -1,0 +1,9 @@
+================ MINH CHỨNG ================
+338057626643	arn:aws:sts::338057626643:assumed-role/voclabs/user5695668=24110181@student.hcmute.edu.vn
+Region: us-east-1
+Giờ:    28/12/2026 10:39:16 (giờ VN)
+============================================
+Sau bước này KHÔNG còn chụp lại được điểm Security Hub CSPM / CIS. Đã có d_t4_diem_console.png chưa?
+Tắt Security Hub CSPM? Gõ yes để làm, Enter để bỏ qua:   [OK]     Đã tắt Security Hub CSPM
+Dừng AWS Config recorder default? Gõ yes để làm, Enter để bỏ qua:   [OK]     Đã dừng default
+Bucket config-bucket-338057626643 (nếu có) do Config tạo, giữ lại cùng bucket báo cáo hoặc xóa trên console.
